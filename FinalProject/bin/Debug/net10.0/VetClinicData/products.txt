@@ -1,0 +1,11 @@
+1|Rabies Vaccine|Vaccine|250.00|350.00|29|10|PetMed Supply
+2|5-in-1 Vaccine|Vaccine|300.00|450.00|25|10|PetMed Supply
+3|Dewormer Tablets|Medicine|40.00|80.00|60|20|PetMed Supply
+4|Amoxicillin Antibiotic|Medicine|120.00|220.00|40|15|VetPharma Inc.
+5|Flea and Tick Drops|Medicine|180.00|320.00|20|8|VetPharma Inc.
+6|Dog Food 1kg|Pet Food|120.00|180.00|50|15|Happy Paws Trading
+7|Cat Food 1kg|Pet Food|130.00|190.00|45|15|Happy Paws Trading
+8|Pet Shampoo 250ml|Grooming|90.00|160.00|30|10|Happy Paws Trading
+9|Dog Collar|Accessories|70.00|140.00|25|8|Happy Paws Trading
+10|Cat Litter 5kg|Accessories|200.00|320.00|4|10|Happy Paws Trading
+11|Pet Vitamins|Medicine|110.00|200.00|0|10|VetPharma Inc.

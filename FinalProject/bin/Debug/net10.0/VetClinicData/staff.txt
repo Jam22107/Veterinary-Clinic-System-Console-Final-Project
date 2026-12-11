@@ -1,0 +1,4 @@
+1|Maria Santos|Receptionist|0918-200-0001|Mon-Sat 8AM-4PM|18000.00|5555
+2|John Dela Cruz|Veterinary Assistant|0918-200-0002|Mon-Fri 9AM-5PM|20000.00|0000
+3|Ana Villanueva|Groomer|0918-200-0003|Tue-Sat 9AM-5PM|17000.00|0000
+4|Mark Tan|Veterinary Assistant|0918-200-0004|Mon-Sat 8AM-4PM|20000.00|0000

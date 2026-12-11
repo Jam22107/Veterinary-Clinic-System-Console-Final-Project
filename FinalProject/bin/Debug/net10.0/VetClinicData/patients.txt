@@ -1,0 +1,40 @@
+Dog|1|Bantay|4|Maria Lopez|0917-111-2222|Rabies (2025-10-29)|Aspin|14.5
+Cat|2|Mingming|2|Carlo Tan|0918-333-4444||True
+Exotic|3|Thumper|1|Ana Go|0919-555-6666||Rabbit
+Dog|4|Brownie|3|Jose Ramirez|0917-201-1001||Aspin|12
+Dog|5|Max|5|Liza Navarro|0917-201-1002|5-in-1 (2025-12-18)|Golden Retriever|30.5
+Dog|6|Choco|2|Paolo Bautista|0917-201-1003||Labrador|27
+Dog|7|Buddy|6|Grace Villanueva|0917-201-1004|Rabies (2026-08-05)|Shih Tzu|7.5
+Dog|8|Rocky|4|Mark Dela Cruz|0917-201-1005||German Shepherd|34
+Dog|9|Luna|1|Jenny Aquino|0917-201-1006|5-in-1 (2026-11-03)|Pomeranian|3.2
+Dog|10|Coco|7|Ramon Castillo|0917-201-1007||Poodle|6.8
+Dog|11|Bruno|3|Sheila Mendoza|0917-201-1008|Rabies (2025-11-18)|Bulldog|22
+Dog|12|Princess|2|Angela Reyes|0917-201-1009||Shih Tzu|6.1
+Dog|13|Zeus|8|Dennis Flores|0917-201-1010|5-in-1 (2025-12-28)|Rottweiler|42
+Dog|14|Snow|4|Cathy Garcia|0917-201-1011||Husky|25
+Dog|15|Bella|5|Rico Santiago|0917-201-1012|Rabies (2026-05-17)|Beagle|11.5
+Dog|16|Tobi|1|Nina Pascual|0917-201-1013||Aspin|8.4
+Dog|17|Oreo|3|Leo Fernandez|0917-201-1014|5-in-1 (2026-10-04)|Dachshund|9
+Dog|18|Duke|9|Maria Lopez|0917-111-2222||Doberman|32
+Dog|19|Kisses|2|Hannah Cruz|0917-201-1015|Rabies (2026-11-23)|Maltese|3.8
+Cat|20|Whiskers|3|Rowena Diaz|0918-202-2001||True
+Cat|21|Mimi|2|Vincent Ocampo|0918-202-2002|Rabies (2025-12-02)|True
+Cat|22|Tigger|5|Camille Estrada|0918-202-2003||False
+Cat|23|Shadow|4|Joel Manalo|0918-202-2004||True
+Cat|24|Muning|6|Teresa Salazar|0918-202-2005|Rabies (2025-12-23)|False
+Cat|25|Cleo|1|Bianca Lim|0918-202-2006||True
+Cat|26|Garfield|7|Edgar Soriano|0918-202-2007||True
+Cat|27|Nala|3|Patricia Ong|0918-202-2008|Rabies (2026-09-04)|True
+Cat|28|Pusa|2|Carlo Tan|0918-333-4444||False
+Cat|29|Simba|4|Kristine Abad|0918-202-2009||True
+Cat|30|Luna|2|Francis Yap|0918-202-2010|Rabies (2025-10-09)|True
+Cat|31|Ginger|5|Melody Tolentino|0918-202-2011||False
+Exotic|32|Hammy|1|Ivan Cortez|0919-203-3001||Hamster
+Exotic|33|Polly|6|Diana Roxas|0919-203-3002||Parrot
+Exotic|34|Peanut|2|Ana Go|0919-555-6666||Guinea Pig
+Exotic|35|Shelly|10|Noel Gutierrez|0919-203-3003||Turtle
+Exotic|36|Rex|3|Mia Hernandez|0919-203-3004||Iguana
+Exotic|37|Cotton|2|Sophia Lazaro|0919-203-3005||Rabbit
+Exotic|38|Kiwi|4|Adrian Bernardo|0919-203-3006||Parrot
+Exotic|39|Nibbles|1|Trisha Valdez|0919-203-3007||Hamster
+Dog|40|pop|2|rit|0929382242|Rabies Vaccine (2026-12-04)|german husky|23

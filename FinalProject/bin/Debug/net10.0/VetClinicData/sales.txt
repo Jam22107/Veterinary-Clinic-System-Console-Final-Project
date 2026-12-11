@@ -1,0 +1,2479 @@
+2023-01-02|Appointments of the day (sample)|12590.00
+2023-01-02|Shop sales of the day (sample)|4490.00
+2023-01-03|Appointments of the day (sample)|14580.00
+2023-01-03|Shop sales of the day (sample)|4490.00
+2023-01-04|Appointments of the day (sample)|12060.00
+2023-01-04|Shop sales of the day (sample)|4170.00
+2023-01-05|Appointments of the day (sample)|14180.00
+2023-01-05|Shop sales of the day (sample)|4130.00
+2023-01-06|Appointments of the day (sample)|12850.00
+2023-01-06|Shop sales of the day (sample)|4490.00
+2023-01-07|Appointments of the day (sample)|15570.00
+2023-01-07|Shop sales of the day (sample)|4820.00
+2023-01-09|Appointments of the day (sample)|13250.00
+2023-01-09|Shop sales of the day (sample)|3500.00
+2023-01-10|Appointments of the day (sample)|12720.00
+2023-01-10|Shop sales of the day (sample)|3980.00
+2023-01-11|Appointments of the day (sample)|12190.00
+2023-01-11|Shop sales of the day (sample)|4020.00
+2023-01-12|Appointments of the day (sample)|14050.00
+2023-01-12|Shop sales of the day (sample)|3380.00
+2023-01-13|Appointments of the day (sample)|14310.00
+2023-01-13|Shop sales of the day (sample)|3860.00
+2023-01-14|Appointments of the day (sample)|17560.00
+2023-01-14|Shop sales of the day (sample)|4620.00
+2023-01-16|Appointments of the day (sample)|13520.00
+2023-01-16|Shop sales of the day (sample)|4370.00
+2023-01-17|Appointments of the day (sample)|11930.00
+2023-01-17|Shop sales of the day (sample)|3540.00
+2023-01-18|Appointments of the day (sample)|13920.00
+2023-01-18|Shop sales of the day (sample)|3540.00
+2023-01-19|Appointments of the day (sample)|12190.00
+2023-01-19|Shop sales of the day (sample)|3380.00
+2023-01-20|Appointments of the day (sample)|14050.00
+2023-01-20|Shop sales of the day (sample)|3460.00
+2023-01-21|Appointments of the day (sample)|16730.00
+2023-01-21|Shop sales of the day (sample)|4620.00
+2023-01-23|Appointments of the day (sample)|12190.00
+2023-01-23|Shop sales of the day (sample)|3740.00
+2023-01-24|Appointments of the day (sample)|12720.00
+2023-01-24|Shop sales of the day (sample)|4410.00
+2023-01-25|Appointments of the day (sample)|13520.00
+2023-01-25|Shop sales of the day (sample)|3700.00
+2023-01-26|Appointments of the day (sample)|13390.00
+2023-01-26|Shop sales of the day (sample)|3460.00
+2023-01-27|Appointments of the day (sample)|14580.00
+2023-01-27|Shop sales of the day (sample)|4130.00
+2023-01-28|Appointments of the day (sample)|15570.00
+2023-01-28|Shop sales of the day (sample)|4320.00
+2023-01-30|Appointments of the day (sample)|14580.00
+2023-01-30|Shop sales of the day (sample)|4330.00
+2023-01-31|Appointments of the day (sample)|14180.00
+2023-01-31|Shop sales of the day (sample)|3380.00
+2023-02-01|Appointments of the day (sample)|13850.00
+2023-02-01|Shop sales of the day (sample)|3580.00
+2023-02-02|Appointments of the day (sample)|13850.00
+2023-02-02|Shop sales of the day (sample)|3390.00
+2023-02-03|Appointments of the day (sample)|13470.00
+2023-02-03|Shop sales of the day (sample)|3620.00
+2023-02-04|Appointments of the day (sample)|15230.00
+2023-02-04|Shop sales of the day (sample)|5050.00
+2023-02-06|Appointments of the day (sample)|13340.00
+2023-02-06|Shop sales of the day (sample)|4310.00
+2023-02-07|Appointments of the day (sample)|12060.00
+2023-02-07|Shop sales of the day (sample)|4190.00
+2023-02-08|Appointments of the day (sample)|12060.00
+2023-02-08|Shop sales of the day (sample)|4000.00
+2023-02-09|Appointments of the day (sample)|12570.00
+2023-02-09|Shop sales of the day (sample)|3920.00
+2023-02-10|Appointments of the day (sample)|11540.00
+2023-02-10|Shop sales of the day (sample)|3730.00
+2023-02-11|Appointments of the day (sample)|17150.00
+2023-02-11|Shop sales of the day (sample)|4380.00
+2023-02-13|Appointments of the day (sample)|13980.00
+2023-02-13|Shop sales of the day (sample)|3770.00
+2023-02-14|Appointments of the day (sample)|13080.00
+2023-02-14|Shop sales of the day (sample)|4270.00
+2023-02-15|Appointments of the day (sample)|13470.00
+2023-02-15|Shop sales of the day (sample)|3580.00
+2023-02-16|Appointments of the day (sample)|14110.00
+2023-02-16|Shop sales of the day (sample)|4000.00
+2023-02-17|Appointments of the day (sample)|13980.00
+2023-02-17|Shop sales of the day (sample)|3420.00
+2023-02-18|Appointments of the day (sample)|17470.00
+2023-02-18|Shop sales of the day (sample)|4520.00
+2023-02-20|Appointments of the day (sample)|11670.00
+2023-02-20|Shop sales of the day (sample)|4160.00
+2023-02-21|Appointments of the day (sample)|13980.00
+2023-02-21|Shop sales of the day (sample)|4230.00
+2023-02-22|Appointments of the day (sample)|13340.00
+2023-02-22|Shop sales of the day (sample)|3420.00
+2023-02-23|Appointments of the day (sample)|12440.00
+2023-02-23|Shop sales of the day (sample)|4420.00
+2023-02-24|Appointments of the day (sample)|11670.00
+2023-02-24|Shop sales of the day (sample)|3500.00
+2023-02-25|Appointments of the day (sample)|17310.00
+2023-02-25|Shop sales of the day (sample)|4670.00
+2023-02-27|Appointments of the day (sample)|12310.00
+2023-02-27|Shop sales of the day (sample)|3620.00
+2023-02-28|Appointments of the day (sample)|13590.00
+2023-02-28|Shop sales of the day (sample)|4420.00
+2023-03-01|Appointments of the day (sample)|16050.00
+2023-03-01|Shop sales of the day (sample)|5490.00
+2023-03-02|Appointments of the day (sample)|15570.00
+2023-03-02|Shop sales of the day (sample)|4090.00
+2023-03-03|Appointments of the day (sample)|17170.00
+2023-03-03|Shop sales of the day (sample)|4530.00
+2023-03-04|Appointments of the day (sample)|19860.00
+2023-03-04|Shop sales of the day (sample)|6320.00
+2023-03-06|Appointments of the day (sample)|14440.00
+2023-03-06|Shop sales of the day (sample)|4670.00
+2023-03-07|Appointments of the day (sample)|15890.00
+2023-03-07|Shop sales of the day (sample)|4530.00
+2023-03-08|Appointments of the day (sample)|16530.00
+2023-03-08|Shop sales of the day (sample)|5150.00
+2023-03-09|Appointments of the day (sample)|16210.00
+2023-03-09|Shop sales of the day (sample)|5490.00
+2023-03-10|Appointments of the day (sample)|17490.00
+2023-03-10|Shop sales of the day (sample)|5100.00
+2023-03-11|Appointments of the day (sample)|19860.00
+2023-03-11|Shop sales of the day (sample)|6380.00
+2023-03-13|Appointments of the day (sample)|16370.00
+2023-03-13|Shop sales of the day (sample)|5390.00
+2023-03-14|Appointments of the day (sample)|17330.00
+2023-03-14|Shop sales of the day (sample)|4140.00
+2023-03-15|Appointments of the day (sample)|17170.00
+2023-03-15|Shop sales of the day (sample)|4240.00
+2023-03-16|Appointments of the day (sample)|16850.00
+2023-03-16|Shop sales of the day (sample)|4860.00
+2023-03-17|Appointments of the day (sample)|15090.00
+2023-03-17|Shop sales of the day (sample)|4860.00
+2023-03-18|Appointments of the day (sample)|19660.00
+2023-03-18|Shop sales of the day (sample)|6020.00
+2023-03-20|Appointments of the day (sample)|17660.00
+2023-03-20|Shop sales of the day (sample)|5340.00
+2023-03-21|Appointments of the day (sample)|15730.00
+2023-03-21|Shop sales of the day (sample)|4380.00
+2023-03-22|Appointments of the day (sample)|16370.00
+2023-03-22|Shop sales of the day (sample)|4480.00
+2023-03-23|Appointments of the day (sample)|15250.00
+2023-03-23|Shop sales of the day (sample)|4770.00
+2023-03-24|Appointments of the day (sample)|16050.00
+2023-03-24|Shop sales of the day (sample)|4330.00
+2023-03-25|Appointments of the day (sample)|20660.00
+2023-03-25|Shop sales of the day (sample)|6500.00
+2023-03-27|Appointments of the day (sample)|17490.00
+2023-03-27|Shop sales of the day (sample)|5100.00
+2023-03-28|Appointments of the day (sample)|15890.00
+2023-03-28|Shop sales of the day (sample)|4820.00
+2023-03-29|Appointments of the day (sample)|15570.00
+2023-03-29|Shop sales of the day (sample)|4770.00
+2023-03-30|Appointments of the day (sample)|15730.00
+2023-03-30|Shop sales of the day (sample)|4960.00
+2023-03-31|Appointments of the day (sample)|15570.00
+2023-03-31|Shop sales of the day (sample)|4530.00
+2023-04-01|Appointments of the day (sample)|18860.00
+2023-04-01|Shop sales of the day (sample)|4780.00
+2023-04-03|Appointments of the day (sample)|14060.00
+2023-04-03|Shop sales of the day (sample)|4000.00
+2023-04-04|Appointments of the day (sample)|15230.00
+2023-04-04|Shop sales of the day (sample)|4480.00
+2023-04-05|Appointments of the day (sample)|15820.00
+2023-04-05|Shop sales of the day (sample)|4310.00
+2023-04-06|Appointments of the day (sample)|14650.00
+2023-04-06|Shop sales of the day (sample)|5010.00
+2023-04-07|Appointments of the day (sample)|15970.00
+2023-04-07|Shop sales of the day (sample)|4130.00
+2023-04-08|Appointments of the day (sample)|19410.00
+2023-04-08|Shop sales of the day (sample)|5160.00
+2023-04-10|Appointments of the day (sample)|14210.00
+2023-04-10|Shop sales of the day (sample)|4220.00
+2023-04-11|Appointments of the day (sample)|15090.00
+2023-04-11|Shop sales of the day (sample)|4350.00
+2023-04-12|Appointments of the day (sample)|16110.00
+2023-04-12|Shop sales of the day (sample)|4000.00
+2023-04-13|Appointments of the day (sample)|14500.00
+2023-04-13|Shop sales of the day (sample)|4040.00
+2023-04-14|Appointments of the day (sample)|13480.00
+2023-04-14|Shop sales of the day (sample)|3910.00
+2023-04-15|Appointments of the day (sample)|16840.00
+2023-04-15|Shop sales of the day (sample)|5820.00
+2023-04-17|Appointments of the day (sample)|13920.00
+2023-04-17|Shop sales of the day (sample)|4000.00
+2023-04-18|Appointments of the day (sample)|15380.00
+2023-04-18|Shop sales of the day (sample)|3870.00
+2023-04-19|Appointments of the day (sample)|15670.00
+2023-04-19|Shop sales of the day (sample)|3950.00
+2023-04-20|Appointments of the day (sample)|15230.00
+2023-04-20|Shop sales of the day (sample)|4660.00
+2023-04-21|Appointments of the day (sample)|15530.00
+2023-04-21|Shop sales of the day (sample)|3910.00
+2023-04-22|Appointments of the day (sample)|17390.00
+2023-04-22|Shop sales of the day (sample)|4780.00
+2023-04-24|Appointments of the day (sample)|14790.00
+2023-04-24|Shop sales of the day (sample)|4920.00
+2023-04-25|Appointments of the day (sample)|14940.00
+2023-04-25|Shop sales of the day (sample)|4700.00
+2023-04-26|Appointments of the day (sample)|13480.00
+2023-04-26|Shop sales of the day (sample)|4790.00
+2023-04-27|Appointments of the day (sample)|16110.00
+2023-04-27|Shop sales of the day (sample)|4220.00
+2023-04-28|Appointments of the day (sample)|15090.00
+2023-04-28|Shop sales of the day (sample)|3950.00
+2023-04-29|Appointments of the day (sample)|16480.00
+2023-04-29|Shop sales of the day (sample)|4830.00
+2023-05-01|Appointments of the day (sample)|16240.00
+2023-05-01|Shop sales of the day (sample)|5080.00
+2023-05-02|Appointments of the day (sample)|16070.00
+2023-05-02|Shop sales of the day (sample)|5670.00
+2023-05-03|Appointments of the day (sample)|17300.00
+2023-05-03|Shop sales of the day (sample)|6040.00
+2023-05-04|Appointments of the day (sample)|16600.00
+2023-05-04|Shop sales of the day (sample)|4610.00
+2023-05-05|Appointments of the day (sample)|15890.00
+2023-05-05|Shop sales of the day (sample)|5030.00
+2023-05-06|Appointments of the day (sample)|22950.00
+2023-05-06|Shop sales of the day (sample)|7020.00
+2023-05-08|Appointments of the day (sample)|17130.00
+2023-05-08|Shop sales of the day (sample)|4660.00
+2023-05-09|Appointments of the day (sample)|18710.00
+2023-05-09|Shop sales of the day (sample)|5510.00
+2023-05-10|Appointments of the day (sample)|16070.00
+2023-05-10|Shop sales of the day (sample)|5300.00
+2023-05-11|Appointments of the day (sample)|16600.00
+2023-05-11|Shop sales of the day (sample)|4660.00
+2023-05-12|Appointments of the day (sample)|17830.00
+2023-05-12|Shop sales of the day (sample)|5990.00
+2023-05-13|Appointments of the day (sample)|20080.00
+2023-05-13|Shop sales of the day (sample)|6890.00
+2023-05-15|Appointments of the day (sample)|18360.00
+2023-05-15|Shop sales of the day (sample)|4660.00
+2023-05-16|Appointments of the day (sample)|16950.00
+2023-05-16|Shop sales of the day (sample)|4710.00
+2023-05-17|Appointments of the day (sample)|18710.00
+2023-05-17|Shop sales of the day (sample)|4550.00
+2023-05-18|Appointments of the day (sample)|16070.00
+2023-05-18|Shop sales of the day (sample)|4770.00
+2023-05-19|Appointments of the day (sample)|18180.00
+2023-05-19|Shop sales of the day (sample)|5080.00
+2023-05-20|Appointments of the day (sample)|22950.00
+2023-05-20|Shop sales of the day (sample)|7220.00
+2023-05-22|Appointments of the day (sample)|18180.00
+2023-05-22|Shop sales of the day (sample)|6090.00
+2023-05-23|Appointments of the day (sample)|17300.00
+2023-05-23|Shop sales of the day (sample)|4820.00
+2023-05-24|Appointments of the day (sample)|15890.00
+2023-05-24|Shop sales of the day (sample)|6090.00
+2023-05-25|Appointments of the day (sample)|17830.00
+2023-05-25|Shop sales of the day (sample)|5400.00
+2023-05-26|Appointments of the day (sample)|19070.00
+2023-05-26|Shop sales of the day (sample)|4550.00
+2023-05-27|Appointments of the day (sample)|23390.00
+2023-05-27|Shop sales of the day (sample)|6950.00
+2023-05-29|Appointments of the day (sample)|16600.00
+2023-05-29|Shop sales of the day (sample)|5720.00
+2023-05-30|Appointments of the day (sample)|17830.00
+2023-05-30|Shop sales of the day (sample)|5610.00
+2023-05-31|Appointments of the day (sample)|18710.00
+2023-05-31|Shop sales of the day (sample)|6090.00
+2023-06-01|Appointments of the day (sample)|13250.00
+2023-06-01|Shop sales of the day (sample)|3930.00
+2023-06-02|Appointments of the day (sample)|13960.00
+2023-06-02|Shop sales of the day (sample)|3600.00
+2023-06-03|Appointments of the day (sample)|16920.00
+2023-06-03|Shop sales of the day (sample)|5500.00
+2023-06-05|Appointments of the day (sample)|12830.00
+2023-06-05|Shop sales of the day (sample)|3980.00
+2023-06-06|Appointments of the day (sample)|15510.00
+2023-06-06|Shop sales of the day (sample)|3930.00
+2023-06-07|Appointments of the day (sample)|14100.00
+2023-06-07|Shop sales of the day (sample)|3640.00
+2023-06-08|Appointments of the day (sample)|12690.00
+2023-06-08|Shop sales of the day (sample)|4100.00
+2023-06-09|Appointments of the day (sample)|15510.00
+2023-06-09|Shop sales of the day (sample)|3600.00
+2023-06-10|Appointments of the day (sample)|16220.00
+2023-06-10|Shop sales of the day (sample)|4650.00
+2023-06-12|Appointments of the day (sample)|12690.00
+2023-06-12|Shop sales of the day (sample)|3680.00
+2023-06-13|Appointments of the day (sample)|14380.00
+2023-06-13|Shop sales of the day (sample)|4100.00
+2023-06-14|Appointments of the day (sample)|14240.00
+2023-06-14|Shop sales of the day (sample)|4530.00
+2023-06-15|Appointments of the day (sample)|14520.00
+2023-06-15|Shop sales of the day (sample)|4020.00
+2023-06-16|Appointments of the day (sample)|14520.00
+2023-06-16|Shop sales of the day (sample)|4780.00
+2023-06-17|Appointments of the day (sample)|15860.00
+2023-06-17|Shop sales of the day (sample)|5290.00
+2023-06-19|Appointments of the day (sample)|13680.00
+2023-06-19|Shop sales of the day (sample)|4060.00
+2023-06-20|Appointments of the day (sample)|14660.00
+2023-06-20|Shop sales of the day (sample)|3810.00
+2023-06-21|Appointments of the day (sample)|14100.00
+2023-06-21|Shop sales of the day (sample)|4270.00
+2023-06-22|Appointments of the day (sample)|13110.00
+2023-06-22|Shop sales of the day (sample)|4820.00
+2023-06-23|Appointments of the day (sample)|12970.00
+2023-06-23|Shop sales of the day (sample)|4310.00
+2023-06-24|Appointments of the day (sample)|19390.00
+2023-06-24|Shop sales of the day (sample)|5600.00
+2023-06-26|Appointments of the day (sample)|14240.00
+2023-06-26|Shop sales of the day (sample)|3980.00
+2023-06-27|Appointments of the day (sample)|13680.00
+2023-06-27|Shop sales of the day (sample)|3600.00
+2023-06-28|Appointments of the day (sample)|14800.00
+2023-06-28|Shop sales of the day (sample)|3890.00
+2023-06-29|Appointments of the day (sample)|13400.00
+2023-06-29|Shop sales of the day (sample)|4570.00
+2023-06-30|Appointments of the day (sample)|13960.00
+2023-06-30|Shop sales of the day (sample)|4360.00
+2023-07-01|Appointments of the day (sample)|20780.00
+2023-07-01|Shop sales of the day (sample)|6000.00
+2023-07-03|Appointments of the day (sample)|16470.00
+2023-07-03|Shop sales of the day (sample)|4990.00
+2023-07-04|Appointments of the day (sample)|16010.00
+2023-07-04|Shop sales of the day (sample)|4430.00
+2023-07-05|Appointments of the day (sample)|16930.00
+2023-07-05|Shop sales of the day (sample)|5310.00
+2023-07-06|Appointments of the day (sample)|14160.00
+2023-07-06|Shop sales of the day (sample)|4340.00
+2023-07-07|Appointments of the day (sample)|15390.00
+2023-07-07|Shop sales of the day (sample)|5220.00
+2023-07-08|Appointments of the day (sample)|17700.00
+2023-07-08|Shop sales of the day (sample)|5540.00
+2023-07-10|Appointments of the day (sample)|16470.00
+2023-07-10|Shop sales of the day (sample)|5220.00
+2023-07-11|Appointments of the day (sample)|15240.00
+2023-07-11|Shop sales of the day (sample)|5080.00
+2023-07-12|Appointments of the day (sample)|14310.00
+2023-07-12|Shop sales of the day (sample)|3920.00
+2023-07-13|Appointments of the day (sample)|15080.00
+2023-07-13|Shop sales of the day (sample)|4020.00
+2023-07-14|Appointments of the day (sample)|16620.00
+2023-07-14|Shop sales of the day (sample)|5080.00
+2023-07-15|Appointments of the day (sample)|18080.00
+2023-07-15|Shop sales of the day (sample)|5540.00
+2023-07-17|Appointments of the day (sample)|15850.00
+2023-07-17|Shop sales of the day (sample)|4760.00
+2023-07-18|Appointments of the day (sample)|15080.00
+2023-07-18|Shop sales of the day (sample)|4890.00
+2023-07-19|Appointments of the day (sample)|14620.00
+2023-07-19|Shop sales of the day (sample)|3970.00
+2023-07-20|Appointments of the day (sample)|16310.00
+2023-07-20|Shop sales of the day (sample)|4710.00
+2023-07-21|Appointments of the day (sample)|16310.00
+2023-07-21|Shop sales of the day (sample)|4660.00
+2023-07-22|Appointments of the day (sample)|20010.00
+2023-07-22|Shop sales of the day (sample)|6230.00
+2023-07-24|Appointments of the day (sample)|15240.00
+2023-07-24|Shop sales of the day (sample)|4760.00
+2023-07-25|Appointments of the day (sample)|14160.00
+2023-07-25|Shop sales of the day (sample)|4760.00
+2023-07-26|Appointments of the day (sample)|16620.00
+2023-07-26|Shop sales of the day (sample)|4430.00
+2023-07-27|Appointments of the day (sample)|14000.00
+2023-07-27|Shop sales of the day (sample)|4480.00
+2023-07-28|Appointments of the day (sample)|14620.00
+2023-07-28|Shop sales of the day (sample)|4850.00
+2023-07-29|Appointments of the day (sample)|20970.00
+2023-07-29|Shop sales of the day (sample)|5480.00
+2023-07-31|Appointments of the day (sample)|16310.00
+2023-07-31|Shop sales of the day (sample)|5220.00
+2023-08-01|Appointments of the day (sample)|13820.00
+2023-08-01|Shop sales of the day (sample)|3940.00
+2023-08-02|Appointments of the day (sample)|14640.00
+2023-08-02|Shop sales of the day (sample)|4390.00
+2023-08-03|Appointments of the day (sample)|15050.00
+2023-08-03|Shop sales of the day (sample)|4150.00
+2023-08-04|Appointments of the day (sample)|13270.00
+2023-08-04|Shop sales of the day (sample)|4390.00
+2023-08-05|Appointments of the day (sample)|16590.00
+2023-08-05|Shop sales of the day (sample)|5280.00
+2023-08-07|Appointments of the day (sample)|13540.00
+2023-08-07|Shop sales of the day (sample)|3490.00
+2023-08-08|Appointments of the day (sample)|13540.00
+2023-08-08|Shop sales of the day (sample)|3610.00
+2023-08-09|Appointments of the day (sample)|13820.00
+2023-08-09|Shop sales of the day (sample)|4230.00
+2023-08-10|Appointments of the day (sample)|13130.00
+2023-08-10|Shop sales of the day (sample)|3780.00
+2023-08-11|Appointments of the day (sample)|14230.00
+2023-08-11|Shop sales of the day (sample)|3940.00
+2023-08-12|Appointments of the day (sample)|17270.00
+2023-08-12|Shop sales of the day (sample)|5750.00
+2023-08-14|Appointments of the day (sample)|14640.00
+2023-08-14|Shop sales of the day (sample)|3730.00
+2023-08-15|Appointments of the day (sample)|13680.00
+2023-08-15|Shop sales of the day (sample)|4430.00
+2023-08-16|Appointments of the day (sample)|14640.00
+2023-08-16|Shop sales of the day (sample)|3610.00
+2023-08-17|Appointments of the day (sample)|15050.00
+2023-08-17|Shop sales of the day (sample)|4350.00
+2023-08-18|Appointments of the day (sample)|12450.00
+2023-08-18|Shop sales of the day (sample)|4600.00
+2023-08-19|Appointments of the day (sample)|16590.00
+2023-08-19|Shop sales of the day (sample)|5540.00
+2023-08-21|Appointments of the day (sample)|12860.00
+2023-08-21|Shop sales of the day (sample)|3690.00
+2023-08-22|Appointments of the day (sample)|14910.00
+2023-08-22|Shop sales of the day (sample)|4470.00
+2023-08-23|Appointments of the day (sample)|14230.00
+2023-08-23|Shop sales of the day (sample)|3780.00
+2023-08-24|Appointments of the day (sample)|12590.00
+2023-08-24|Shop sales of the day (sample)|4560.00
+2023-08-25|Appointments of the day (sample)|14360.00
+2023-08-25|Shop sales of the day (sample)|3490.00
+2023-08-26|Appointments of the day (sample)|16930.00
+2023-08-26|Shop sales of the day (sample)|4920.00
+2023-08-28|Appointments of the day (sample)|14090.00
+2023-08-28|Shop sales of the day (sample)|3820.00
+2023-08-29|Appointments of the day (sample)|14230.00
+2023-08-29|Shop sales of the day (sample)|3570.00
+2023-08-30|Appointments of the day (sample)|13950.00
+2023-08-30|Shop sales of the day (sample)|3570.00
+2023-08-31|Appointments of the day (sample)|12590.00
+2023-08-31|Shop sales of the day (sample)|4190.00
+2023-09-01|Appointments of the day (sample)|16540.00
+2023-09-01|Shop sales of the day (sample)|4870.00
+2023-09-02|Appointments of the day (sample)|20470.00
+2023-09-02|Shop sales of the day (sample)|5490.00
+2023-09-04|Appointments of the day (sample)|15100.00
+2023-09-04|Shop sales of the day (sample)|5060.00
+2023-09-05|Appointments of the day (sample)|14950.00
+2023-09-05|Shop sales of the day (sample)|5100.00
+2023-09-06|Appointments of the day (sample)|16540.00
+2023-09-06|Shop sales of the day (sample)|4820.00
+2023-09-07|Appointments of the day (sample)|16060.00
+2023-09-07|Shop sales of the day (sample)|5010.00
+2023-09-08|Appointments of the day (sample)|16540.00
+2023-09-08|Shop sales of the day (sample)|5390.00
+2023-09-09|Appointments of the day (sample)|19280.00
+2023-09-09|Shop sales of the day (sample)|6200.00
+2023-09-11|Appointments of the day (sample)|15900.00
+2023-09-11|Shop sales of the day (sample)|4870.00
+2023-09-12|Appointments of the day (sample)|15740.00
+2023-09-12|Shop sales of the day (sample)|4390.00
+2023-09-13|Appointments of the day (sample)|16540.00
+2023-09-13|Shop sales of the day (sample)|4200.00
+2023-09-14|Appointments of the day (sample)|16850.00
+2023-09-14|Shop sales of the day (sample)|5150.00
+2023-09-15|Appointments of the day (sample)|14630.00
+2023-09-15|Shop sales of the day (sample)|4200.00
+2023-09-16|Appointments of the day (sample)|20070.00
+2023-09-16|Shop sales of the day (sample)|5840.00
+2023-09-18|Appointments of the day (sample)|17330.00
+2023-09-18|Shop sales of the day (sample)|4150.00
+2023-09-19|Appointments of the day (sample)|17490.00
+2023-09-19|Shop sales of the day (sample)|5150.00
+2023-09-20|Appointments of the day (sample)|16850.00
+2023-09-20|Shop sales of the day (sample)|4100.00
+2023-09-21|Appointments of the day (sample)|15900.00
+2023-09-21|Shop sales of the day (sample)|4960.00
+2023-09-22|Appointments of the day (sample)|15260.00
+2023-09-22|Shop sales of the day (sample)|4870.00
+2023-09-23|Appointments of the day (sample)|19680.00
+2023-09-23|Shop sales of the day (sample)|6080.00
+2023-09-25|Appointments of the day (sample)|17170.00
+2023-09-25|Shop sales of the day (sample)|4250.00
+2023-09-26|Appointments of the day (sample)|14470.00
+2023-09-26|Shop sales of the day (sample)|4770.00
+2023-09-27|Appointments of the day (sample)|17170.00
+2023-09-27|Shop sales of the day (sample)|5100.00
+2023-09-28|Appointments of the day (sample)|17490.00
+2023-09-28|Shop sales of the day (sample)|4580.00
+2023-09-29|Appointments of the day (sample)|15260.00
+2023-09-29|Shop sales of the day (sample)|4670.00
+2023-09-30|Appointments of the day (sample)|18280.00
+2023-09-30|Shop sales of the day (sample)|5960.00
+2023-10-02|Appointments of the day (sample)|15880.00
+2023-10-02|Shop sales of the day (sample)|4220.00
+2023-10-03|Appointments of the day (sample)|16700.00
+2023-10-03|Shop sales of the day (sample)|5360.00
+2023-10-04|Appointments of the day (sample)|17860.00
+2023-10-04|Shop sales of the day (sample)|4320.00
+2023-10-05|Appointments of the day (sample)|15210.00
+2023-10-05|Shop sales of the day (sample)|4370.00
+2023-10-06|Appointments of the day (sample)|17530.00
+2023-10-06|Shop sales of the day (sample)|5460.00
+2023-10-07|Appointments of the day (sample)|21290.00
+2023-10-07|Shop sales of the day (sample)|6330.00
+2023-10-09|Appointments of the day (sample)|17530.00
+2023-10-09|Shop sales of the day (sample)|5510.00
+2023-10-10|Appointments of the day (sample)|17030.00
+2023-10-10|Shop sales of the day (sample)|4810.00
+2023-10-11|Appointments of the day (sample)|17360.00
+2023-10-11|Shop sales of the day (sample)|4660.00
+2023-10-12|Appointments of the day (sample)|18030.00
+2023-10-12|Shop sales of the day (sample)|4420.00
+2023-10-13|Appointments of the day (sample)|17860.00
+2023-10-13|Shop sales of the day (sample)|4710.00
+2023-10-14|Appointments of the day (sample)|21090.00
+2023-10-14|Shop sales of the day (sample)|5400.00
+2023-10-16|Appointments of the day (sample)|15880.00
+2023-10-16|Shop sales of the day (sample)|5560.00
+2023-10-17|Appointments of the day (sample)|16210.00
+2023-10-17|Shop sales of the day (sample)|4420.00
+2023-10-18|Appointments of the day (sample)|15550.00
+2023-10-18|Shop sales of the day (sample)|4420.00
+2023-10-19|Appointments of the day (sample)|16540.00
+2023-10-19|Shop sales of the day (sample)|5710.00
+2023-10-20|Appointments of the day (sample)|16370.00
+2023-10-20|Shop sales of the day (sample)|4370.00
+2023-10-21|Appointments of the day (sample)|20670.00
+2023-10-21|Shop sales of the day (sample)|5270.00
+2023-10-23|Appointments of the day (sample)|18030.00
+2023-10-23|Shop sales of the day (sample)|5510.00
+2023-10-24|Appointments of the day (sample)|16370.00
+2023-10-24|Shop sales of the day (sample)|4960.00
+2023-10-25|Appointments of the day (sample)|15880.00
+2023-10-25|Shop sales of the day (sample)|4860.00
+2023-10-26|Appointments of the day (sample)|15050.00
+2023-10-26|Shop sales of the day (sample)|4660.00
+2023-10-27|Appointments of the day (sample)|16370.00
+2023-10-27|Shop sales of the day (sample)|5660.00
+2023-10-28|Appointments of the day (sample)|19020.00
+2023-10-28|Shop sales of the day (sample)|6880.00
+2023-10-30|Appointments of the day (sample)|15880.00
+2023-10-30|Shop sales of the day (sample)|5710.00
+2023-10-31|Appointments of the day (sample)|16700.00
+2023-10-31|Shop sales of the day (sample)|4370.00
+2023-11-01|Appointments of the day (sample)|15040.00
+2023-11-01|Shop sales of the day (sample)|5070.00
+2023-11-02|Appointments of the day (sample)|17060.00
+2023-11-02|Shop sales of the day (sample)|4560.00
+2023-11-03|Appointments of the day (sample)|15510.00
+2023-11-03|Shop sales of the day (sample)|4560.00
+2023-11-04|Appointments of the day (sample)|21330.00
+2023-11-04|Shop sales of the day (sample)|6110.00
+2023-11-06|Appointments of the day (sample)|17060.00
+2023-11-06|Shop sales of the day (sample)|5260.00
+2023-11-07|Appointments of the day (sample)|15980.00
+2023-11-07|Shop sales of the day (sample)|4370.00
+2023-11-08|Appointments of the day (sample)|15980.00
+2023-11-08|Shop sales of the day (sample)|4050.00
+2023-11-09|Appointments of the day (sample)|16130.00
+2023-11-09|Shop sales of the day (sample)|4470.00
+2023-11-10|Appointments of the day (sample)|15820.00
+2023-11-10|Shop sales of the day (sample)|4560.00
+2023-11-11|Appointments of the day (sample)|20940.00
+2023-11-11|Shop sales of the day (sample)|6460.00
+2023-11-13|Appointments of the day (sample)|15350.00
+2023-11-13|Shop sales of the day (sample)|5120.00
+2023-11-14|Appointments of the day (sample)|15350.00
+2023-11-14|Shop sales of the day (sample)|4330.00
+2023-11-15|Appointments of the day (sample)|14730.00
+2023-11-15|Shop sales of the day (sample)|4840.00
+2023-11-16|Appointments of the day (sample)|15040.00
+2023-11-16|Shop sales of the day (sample)|5030.00
+2023-11-17|Appointments of the day (sample)|15670.00
+2023-11-17|Shop sales of the day (sample)|5160.00
+2023-11-18|Appointments of the day (sample)|18220.00
+2023-11-18|Shop sales of the day (sample)|5930.00
+2023-11-20|Appointments of the day (sample)|15200.00
+2023-11-20|Shop sales of the day (sample)|5070.00
+2023-11-21|Appointments of the day (sample)|14270.00
+2023-11-21|Shop sales of the day (sample)|4370.00
+2023-11-22|Appointments of the day (sample)|15510.00
+2023-11-22|Shop sales of the day (sample)|4790.00
+2023-11-23|Appointments of the day (sample)|15350.00
+2023-11-23|Shop sales of the day (sample)|4560.00
+2023-11-24|Appointments of the day (sample)|15350.00
+2023-11-24|Shop sales of the day (sample)|5120.00
+2023-11-25|Appointments of the day (sample)|18810.00
+2023-11-25|Shop sales of the day (sample)|5870.00
+2023-11-27|Appointments of the day (sample)|15200.00
+2023-11-27|Shop sales of the day (sample)|5350.00
+2023-11-28|Appointments of the day (sample)|16440.00
+2023-11-28|Shop sales of the day (sample)|5160.00
+2023-11-29|Appointments of the day (sample)|15200.00
+2023-11-29|Shop sales of the day (sample)|4610.00
+2023-11-30|Appointments of the day (sample)|16130.00
+2023-11-30|Shop sales of the day (sample)|4700.00
+2023-12-01|Appointments of the day (sample)|17770.00
+2023-12-01|Shop sales of the day (sample)|6120.00
+2023-12-02|Appointments of the day (sample)|23860.00
+2023-12-02|Shop sales of the day (sample)|6730.00
+2023-12-04|Appointments of the day (sample)|19660.00
+2023-12-04|Shop sales of the day (sample)|5100.00
+2023-12-05|Appointments of the day (sample)|20410.00
+2023-12-05|Shop sales of the day (sample)|4930.00
+2023-12-06|Appointments of the day (sample)|17770.00
+2023-12-06|Shop sales of the day (sample)|4930.00
+2023-12-07|Appointments of the day (sample)|17390.00
+2023-12-07|Shop sales of the day (sample)|5950.00
+2023-12-08|Appointments of the day (sample)|17200.00
+2023-12-08|Shop sales of the day (sample)|6410.00
+2023-12-09|Appointments of the day (sample)|25280.00
+2023-12-09|Shop sales of the day (sample)|8150.00
+2023-12-11|Appointments of the day (sample)|18330.00
+2023-12-11|Shop sales of the day (sample)|6290.00
+2023-12-12|Appointments of the day (sample)|17010.00
+2023-12-12|Shop sales of the day (sample)|6520.00
+2023-12-13|Appointments of the day (sample)|18710.00
+2023-12-13|Shop sales of the day (sample)|5500.00
+2023-12-14|Appointments of the day (sample)|19280.00
+2023-12-14|Shop sales of the day (sample)|5670.00
+2023-12-15|Appointments of the day (sample)|20600.00
+2023-12-15|Shop sales of the day (sample)|6290.00
+2023-12-16|Appointments of the day (sample)|22440.00
+2023-12-16|Shop sales of the day (sample)|7800.00
+2023-12-18|Appointments of the day (sample)|18900.00
+2023-12-18|Shop sales of the day (sample)|5390.00
+2023-12-19|Appointments of the day (sample)|17200.00
+2023-12-19|Shop sales of the day (sample)|5050.00
+2023-12-20|Appointments of the day (sample)|19660.00
+2023-12-20|Shop sales of the day (sample)|6410.00
+2023-12-21|Appointments of the day (sample)|17580.00
+2023-12-21|Shop sales of the day (sample)|4880.00
+2023-12-22|Appointments of the day (sample)|19090.00
+2023-12-22|Shop sales of the day (sample)|6520.00
+2023-12-23|Appointments of the day (sample)|25280.00
+2023-12-23|Shop sales of the day (sample)|6870.00
+2023-12-25|Appointments of the day (sample)|19090.00
+2023-12-25|Shop sales of the day (sample)|5440.00
+2023-12-26|Appointments of the day (sample)|17960.00
+2023-12-26|Shop sales of the day (sample)|6070.00
+2023-12-27|Appointments of the day (sample)|17770.00
+2023-12-27|Shop sales of the day (sample)|6290.00
+2023-12-28|Appointments of the day (sample)|18330.00
+2023-12-28|Shop sales of the day (sample)|4930.00
+2023-12-29|Appointments of the day (sample)|20600.00
+2023-12-29|Shop sales of the day (sample)|6290.00
+2023-12-30|Appointments of the day (sample)|21260.00
+2023-12-30|Shop sales of the day (sample)|7300.00
+2024-01-01|Appointments of the day (sample)|16320.00
+2024-01-01|Shop sales of the day (sample)|4410.00
+2024-01-02|Appointments of the day (sample)|17290.00
+2024-01-02|Shop sales of the day (sample)|4310.00
+2024-01-03|Appointments of the day (sample)|14540.00
+2024-01-03|Shop sales of the day (sample)|4750.00
+2024-01-04|Appointments of the day (sample)|17290.00
+2024-01-04|Shop sales of the day (sample)|5480.00
+2024-01-05|Appointments of the day (sample)|14540.00
+2024-01-05|Shop sales of the day (sample)|4900.00
+2024-01-06|Appointments of the day (sample)|21820.00
+2024-01-06|Shop sales of the day (sample)|6970.00
+2024-01-08|Appointments of the day (sample)|17780.00
+2024-01-08|Shop sales of the day (sample)|5530.00
+2024-01-09|Appointments of the day (sample)|15030.00
+2024-01-09|Shop sales of the day (sample)|5240.00
+2024-01-10|Appointments of the day (sample)|17130.00
+2024-01-10|Shop sales of the day (sample)|4700.00
+2024-01-11|Appointments of the day (sample)|15840.00
+2024-01-11|Shop sales of the day (sample)|4170.00
+2024-01-12|Appointments of the day (sample)|16640.00
+2024-01-12|Shop sales of the day (sample)|4750.00
+2024-01-13|Appointments of the day (sample)|18380.00
+2024-01-13|Shop sales of the day (sample)|5390.00
+2024-01-15|Appointments of the day (sample)|17450.00
+2024-01-15|Shop sales of the day (sample)|4560.00
+2024-01-16|Appointments of the day (sample)|14710.00
+2024-01-16|Shop sales of the day (sample)|4850.00
+2024-01-17|Appointments of the day (sample)|15030.00
+2024-01-17|Shop sales of the day (sample)|5430.00
+2024-01-18|Appointments of the day (sample)|16640.00
+2024-01-18|Shop sales of the day (sample)|4560.00
+2024-01-19|Appointments of the day (sample)|16160.00
+2024-01-19|Shop sales of the day (sample)|4850.00
+2024-01-20|Appointments of the day (sample)|18790.00
+2024-01-20|Shop sales of the day (sample)|6420.00
+2024-01-22|Appointments of the day (sample)|15510.00
+2024-01-22|Shop sales of the day (sample)|5480.00
+2024-01-23|Appointments of the day (sample)|16320.00
+2024-01-23|Shop sales of the day (sample)|4940.00
+2024-01-24|Appointments of the day (sample)|17780.00
+2024-01-24|Shop sales of the day (sample)|4800.00
+2024-01-25|Appointments of the day (sample)|16320.00
+2024-01-25|Shop sales of the day (sample)|5330.00
+2024-01-26|Appointments of the day (sample)|15840.00
+2024-01-26|Shop sales of the day (sample)|5190.00
+2024-01-27|Appointments of the day (sample)|19190.00
+2024-01-27|Shop sales of the day (sample)|6790.00
+2024-01-29|Appointments of the day (sample)|15030.00
+2024-01-29|Shop sales of the day (sample)|4610.00
+2024-01-30|Appointments of the day (sample)|15030.00
+2024-01-30|Shop sales of the day (sample)|4800.00
+2024-01-31|Appointments of the day (sample)|16640.00
+2024-01-31|Shop sales of the day (sample)|4900.00
+2024-02-01|Appointments of the day (sample)|12070.00
+2024-02-01|Shop sales of the day (sample)|3500.00
+2024-02-02|Appointments of the day (sample)|13650.00
+2024-02-02|Shop sales of the day (sample)|3660.00
+2024-02-03|Appointments of the day (sample)|17220.00
+2024-02-03|Shop sales of the day (sample)|4720.00
+2024-02-05|Appointments of the day (sample)|12730.00
+2024-02-05|Shop sales of the day (sample)|4250.00
+2024-02-06|Appointments of the day (sample)|12200.00
+2024-02-06|Shop sales of the day (sample)|4410.00
+2024-02-07|Appointments of the day (sample)|13250.00
+2024-02-07|Shop sales of the day (sample)|3940.00
+2024-02-08|Appointments of the day (sample)|13120.00
+2024-02-08|Shop sales of the day (sample)|4290.00
+2024-02-09|Appointments of the day (sample)|13120.00
+2024-02-09|Shop sales of the day (sample)|3860.00
+2024-02-10|Appointments of the day (sample)|17710.00
+2024-02-10|Shop sales of the day (sample)|5510.00
+2024-02-12|Appointments of the day (sample)|14040.00
+2024-02-12|Shop sales of the day (sample)|3460.00
+2024-02-13|Appointments of the day (sample)|12200.00
+2024-02-13|Shop sales of the day (sample)|4410.00
+2024-02-14|Appointments of the day (sample)|12470.00
+2024-02-14|Shop sales of the day (sample)|4250.00
+2024-02-15|Appointments of the day (sample)|12200.00
+2024-02-15|Shop sales of the day (sample)|3390.00
+2024-02-16|Appointments of the day (sample)|12200.00
+2024-02-16|Shop sales of the day (sample)|3740.00
+2024-02-17|Appointments of the day (sample)|17550.00
+2024-02-17|Shop sales of the day (sample)|5270.00
+2024-02-19|Appointments of the day (sample)|12330.00
+2024-02-19|Shop sales of the day (sample)|4130.00
+2024-02-20|Appointments of the day (sample)|14300.00
+2024-02-20|Shop sales of the day (sample)|3900.00
+2024-02-21|Appointments of the day (sample)|11940.00
+2024-02-21|Shop sales of the day (sample)|4020.00
+2024-02-22|Appointments of the day (sample)|13520.00
+2024-02-22|Shop sales of the day (sample)|4130.00
+2024-02-23|Appointments of the day (sample)|13910.00
+2024-02-23|Shop sales of the day (sample)|3540.00
+2024-02-24|Appointments of the day (sample)|16730.00
+2024-02-24|Shop sales of the day (sample)|5270.00
+2024-02-26|Appointments of the day (sample)|12730.00
+2024-02-26|Shop sales of the day (sample)|4450.00
+2024-02-27|Appointments of the day (sample)|14040.00
+2024-02-27|Shop sales of the day (sample)|3580.00
+2024-02-28|Appointments of the day (sample)|13780.00
+2024-02-28|Shop sales of the day (sample)|3460.00
+2024-02-29|Appointments of the day (sample)|13650.00
+2024-02-29|Shop sales of the day (sample)|4450.00
+2024-03-01|Appointments of the day (sample)|15700.00
+2024-03-01|Shop sales of the day (sample)|5030.00
+2024-03-02|Appointments of the day (sample)|19050.00
+2024-03-02|Shop sales of the day (sample)|6410.00
+2024-03-04|Appointments of the day (sample)|14470.00
+2024-03-04|Shop sales of the day (sample)|5120.00
+2024-03-05|Appointments of the day (sample)|16780.00
+2024-03-05|Shop sales of the day (sample)|4060.00
+2024-03-06|Appointments of the day (sample)|16010.00
+2024-03-06|Shop sales of the day (sample)|4200.00
+2024-03-07|Appointments of the day (sample)|13850.00
+2024-03-07|Shop sales of the day (sample)|5170.00
+2024-03-08|Appointments of the day (sample)|15080.00
+2024-03-08|Shop sales of the day (sample)|4890.00
+2024-03-09|Appointments of the day (sample)|20780.00
+2024-03-09|Shop sales of the day (sample)|5890.00
+2024-03-11|Appointments of the day (sample)|13850.00
+2024-03-11|Shop sales of the day (sample)|4940.00
+2024-03-12|Appointments of the day (sample)|16780.00
+2024-03-12|Shop sales of the day (sample)|5030.00
+2024-03-13|Appointments of the day (sample)|14620.00
+2024-03-13|Shop sales of the day (sample)|4020.00
+2024-03-14|Appointments of the day (sample)|16010.00
+2024-03-14|Shop sales of the day (sample)|4620.00
+2024-03-15|Appointments of the day (sample)|15240.00
+2024-03-15|Shop sales of the day (sample)|4660.00
+2024-03-16|Appointments of the day (sample)|18660.00
+2024-03-16|Shop sales of the day (sample)|6580.00
+2024-03-18|Appointments of the day (sample)|16780.00
+2024-03-18|Shop sales of the day (sample)|4340.00
+2024-03-19|Appointments of the day (sample)|14000.00
+2024-03-19|Shop sales of the day (sample)|4850.00
+2024-03-20|Appointments of the day (sample)|16780.00
+2024-03-20|Shop sales of the day (sample)|4570.00
+2024-03-21|Appointments of the day (sample)|15850.00
+2024-03-21|Shop sales of the day (sample)|5120.00
+2024-03-22|Appointments of the day (sample)|15390.00
+2024-03-22|Shop sales of the day (sample)|4760.00
+2024-03-23|Appointments of the day (sample)|20780.00
+2024-03-23|Shop sales of the day (sample)|6120.00
+2024-03-25|Appointments of the day (sample)|16160.00
+2024-03-25|Shop sales of the day (sample)|4660.00
+2024-03-26|Appointments of the day (sample)|14160.00
+2024-03-26|Shop sales of the day (sample)|5260.00
+2024-03-27|Appointments of the day (sample)|15700.00
+2024-03-27|Shop sales of the day (sample)|5080.00
+2024-03-28|Appointments of the day (sample)|16930.00
+2024-03-28|Shop sales of the day (sample)|4250.00
+2024-03-29|Appointments of the day (sample)|16780.00
+2024-03-29|Shop sales of the day (sample)|4850.00
+2024-03-30|Appointments of the day (sample)|20200.00
+2024-03-30|Shop sales of the day (sample)|5540.00
+2024-04-01|Appointments of the day (sample)|16740.00
+2024-04-01|Shop sales of the day (sample)|4640.00
+2024-04-02|Appointments of the day (sample)|18200.00
+2024-04-02|Shop sales of the day (sample)|4800.00
+2024-04-03|Appointments of the day (sample)|19840.00
+2024-04-03|Shop sales of the day (sample)|5350.00
+2024-04-04|Appointments of the day (sample)|18930.00
+2024-04-04|Shop sales of the day (sample)|5510.00
+2024-04-05|Appointments of the day (sample)|20020.00
+2024-04-05|Shop sales of the day (sample)|4910.00
+2024-04-06|Appointments of the day (sample)|22300.00
+2024-04-06|Shop sales of the day (sample)|6140.00
+2024-04-08|Appointments of the day (sample)|17650.00
+2024-04-08|Shop sales of the day (sample)|6220.00
+2024-04-09|Appointments of the day (sample)|19840.00
+2024-04-09|Shop sales of the day (sample)|4750.00
+2024-04-10|Appointments of the day (sample)|16380.00
+2024-04-10|Shop sales of the day (sample)|4750.00
+2024-04-11|Appointments of the day (sample)|18020.00
+2024-04-11|Shop sales of the day (sample)|6060.00
+2024-04-12|Appointments of the day (sample)|17290.00
+2024-04-12|Shop sales of the day (sample)|4700.00
+2024-04-13|Appointments of the day (sample)|23660.00
+2024-04-13|Shop sales of the day (sample)|7780.00
+2024-04-15|Appointments of the day (sample)|18930.00
+2024-04-15|Shop sales of the day (sample)|6120.00
+2024-04-16|Appointments of the day (sample)|18560.00
+2024-04-16|Shop sales of the day (sample)|5570.00
+2024-04-17|Appointments of the day (sample)|16740.00
+2024-04-17|Shop sales of the day (sample)|4640.00
+2024-04-18|Appointments of the day (sample)|17290.00
+2024-04-18|Shop sales of the day (sample)|5570.00
+2024-04-19|Appointments of the day (sample)|18930.00
+2024-04-19|Shop sales of the day (sample)|6170.00
+2024-04-20|Appointments of the day (sample)|24340.00
+2024-04-20|Shop sales of the day (sample)|6760.00
+2024-04-22|Appointments of the day (sample)|16740.00
+2024-04-22|Shop sales of the day (sample)|5840.00
+2024-04-23|Appointments of the day (sample)|18380.00
+2024-04-23|Shop sales of the day (sample)|4860.00
+2024-04-24|Appointments of the day (sample)|16930.00
+2024-04-24|Shop sales of the day (sample)|4860.00
+2024-04-25|Appointments of the day (sample)|19110.00
+2024-04-25|Shop sales of the day (sample)|5240.00
+2024-04-26|Appointments of the day (sample)|19110.00
+2024-04-26|Shop sales of the day (sample)|5950.00
+2024-04-27|Appointments of the day (sample)|21610.00
+2024-04-27|Shop sales of the day (sample)|7640.00
+2024-04-29|Appointments of the day (sample)|16380.00
+2024-04-29|Shop sales of the day (sample)|4860.00
+2024-04-30|Appointments of the day (sample)|19660.00
+2024-04-30|Shop sales of the day (sample)|5620.00
+2024-05-01|Appointments of the day (sample)|17110.00
+2024-05-01|Shop sales of the day (sample)|5130.00
+2024-05-02|Appointments of the day (sample)|15570.00
+2024-05-02|Shop sales of the day (sample)|4820.00
+2024-05-03|Appointments of the day (sample)|17280.00
+2024-05-03|Shop sales of the day (sample)|4980.00
+2024-05-04|Appointments of the day (sample)|19460.00
+2024-05-04|Shop sales of the day (sample)|7120.00
+2024-05-06|Appointments of the day (sample)|15740.00
+2024-05-06|Shop sales of the day (sample)|4980.00
+2024-05-07|Appointments of the day (sample)|18650.00
+2024-05-07|Shop sales of the day (sample)|5800.00
+2024-05-08|Appointments of the day (sample)|18300.00
+2024-05-08|Shop sales of the day (sample)|5130.00
+2024-05-09|Appointments of the day (sample)|16770.00
+2024-05-09|Shop sales of the day (sample)|4570.00
+2024-05-10|Appointments of the day (sample)|16940.00
+2024-05-10|Shop sales of the day (sample)|5850.00
+2024-05-11|Appointments of the day (sample)|20530.00
+2024-05-11|Shop sales of the day (sample)|6480.00
+2024-05-13|Appointments of the day (sample)|16420.00
+2024-05-13|Shop sales of the day (sample)|5440.00
+2024-05-14|Appointments of the day (sample)|15570.00
+2024-05-14|Shop sales of the day (sample)|4820.00
+2024-05-15|Appointments of the day (sample)|16590.00
+2024-05-15|Shop sales of the day (sample)|4720.00
+2024-05-16|Appointments of the day (sample)|18650.00
+2024-05-16|Shop sales of the day (sample)|5340.00
+2024-05-17|Appointments of the day (sample)|17790.00
+2024-05-17|Shop sales of the day (sample)|5180.00
+2024-05-18|Appointments of the day (sample)|23520.00
+2024-05-18|Shop sales of the day (sample)|5650.00
+2024-05-20|Appointments of the day (sample)|17790.00
+2024-05-20|Shop sales of the day (sample)|4770.00
+2024-05-21|Appointments of the day (sample)|15910.00
+2024-05-21|Shop sales of the day (sample)|4980.00
+2024-05-22|Appointments of the day (sample)|17960.00
+2024-05-22|Shop sales of the day (sample)|4570.00
+2024-05-23|Appointments of the day (sample)|17450.00
+2024-05-23|Shop sales of the day (sample)|4820.00
+2024-05-24|Appointments of the day (sample)|17110.00
+2024-05-24|Shop sales of the day (sample)|4820.00
+2024-05-25|Appointments of the day (sample)|19460.00
+2024-05-25|Shop sales of the day (sample)|6860.00
+2024-05-27|Appointments of the day (sample)|18130.00
+2024-05-27|Shop sales of the day (sample)|5030.00
+2024-05-28|Appointments of the day (sample)|18480.00
+2024-05-28|Shop sales of the day (sample)|4820.00
+2024-05-29|Appointments of the day (sample)|18300.00
+2024-05-29|Shop sales of the day (sample)|5540.00
+2024-05-30|Appointments of the day (sample)|17280.00
+2024-05-30|Shop sales of the day (sample)|4670.00
+2024-05-31|Appointments of the day (sample)|17450.00
+2024-05-31|Shop sales of the day (sample)|4410.00
+2024-06-01|Appointments of the day (sample)|19500.00
+2024-06-01|Shop sales of the day (sample)|5360.00
+2024-06-03|Appointments of the day (sample)|15450.00
+2024-06-03|Shop sales of the day (sample)|5030.00
+2024-06-04|Appointments of the day (sample)|14000.00
+2024-06-04|Shop sales of the day (sample)|4370.00
+2024-06-05|Appointments of the day (sample)|14430.00
+2024-06-05|Shop sales of the day (sample)|3890.00
+2024-06-06|Appointments of the day (sample)|14730.00
+2024-06-06|Shop sales of the day (sample)|4330.00
+2024-06-07|Appointments of the day (sample)|15600.00
+2024-06-07|Shop sales of the day (sample)|3980.00
+2024-06-08|Appointments of the day (sample)|18590.00
+2024-06-08|Shop sales of the day (sample)|5140.00
+2024-06-10|Appointments of the day (sample)|13120.00
+2024-06-10|Shop sales of the day (sample)|4240.00
+2024-06-11|Appointments of the day (sample)|14000.00
+2024-06-11|Shop sales of the day (sample)|4200.00
+2024-06-12|Appointments of the day (sample)|16040.00
+2024-06-12|Shop sales of the day (sample)|3720.00
+2024-06-13|Appointments of the day (sample)|16040.00
+2024-06-13|Shop sales of the day (sample)|4510.00
+2024-06-14|Appointments of the day (sample)|14140.00
+2024-06-14|Shop sales of the day (sample)|4370.00
+2024-06-15|Appointments of the day (sample)|19680.00
+2024-06-15|Shop sales of the day (sample)|5190.00
+2024-06-17|Appointments of the day (sample)|14870.00
+2024-06-17|Shop sales of the day (sample)|4720.00
+2024-06-18|Appointments of the day (sample)|16040.00
+2024-06-18|Shop sales of the day (sample)|5030.00
+2024-06-19|Appointments of the day (sample)|15310.00
+2024-06-19|Shop sales of the day (sample)|4420.00
+2024-06-20|Appointments of the day (sample)|15020.00
+2024-06-20|Shop sales of the day (sample)|4020.00
+2024-06-21|Appointments of the day (sample)|14140.00
+2024-06-21|Shop sales of the day (sample)|5030.00
+2024-06-22|Appointments of the day (sample)|19870.00
+2024-06-22|Shop sales of the day (sample)|4920.00
+2024-06-24|Appointments of the day (sample)|13850.00
+2024-06-24|Shop sales of the day (sample)|4810.00
+2024-06-25|Appointments of the day (sample)|13270.00
+2024-06-25|Shop sales of the day (sample)|3940.00
+2024-06-26|Appointments of the day (sample)|14580.00
+2024-06-26|Shop sales of the day (sample)|4070.00
+2024-06-27|Appointments of the day (sample)|16040.00
+2024-06-27|Shop sales of the day (sample)|4020.00
+2024-06-28|Appointments of the day (sample)|14000.00
+2024-06-28|Shop sales of the day (sample)|5030.00
+2024-06-29|Appointments of the day (sample)|19500.00
+2024-06-29|Shop sales of the day (sample)|5190.00
+2024-07-01|Appointments of the day (sample)|15640.00
+2024-07-01|Shop sales of the day (sample)|4520.00
+2024-07-02|Appointments of the day (sample)|13160.00
+2024-07-02|Shop sales of the day (sample)|3730.00
+2024-07-03|Appointments of the day (sample)|13740.00
+2024-07-03|Shop sales of the day (sample)|3820.00
+2024-07-04|Appointments of the day (sample)|14040.00
+2024-07-04|Shop sales of the day (sample)|3820.00
+2024-07-05|Appointments of the day (sample)|16080.00
+2024-07-05|Shop sales of the day (sample)|4910.00
+2024-07-06|Appointments of the day (sample)|18820.00
+2024-07-06|Shop sales of the day (sample)|4930.00
+2024-07-08|Appointments of the day (sample)|14910.00
+2024-07-08|Shop sales of the day (sample)|4690.00
+2024-07-09|Appointments of the day (sample)|13890.00
+2024-07-09|Shop sales of the day (sample)|4470.00
+2024-07-10|Appointments of the day (sample)|14040.00
+2024-07-10|Shop sales of the day (sample)|5040.00
+2024-07-11|Appointments of the day (sample)|13160.00
+2024-07-11|Shop sales of the day (sample)|4340.00
+2024-07-12|Appointments of the day (sample)|13600.00
+2024-07-12|Shop sales of the day (sample)|3820.00
+2024-07-13|Appointments of the day (sample)|17000.00
+2024-07-13|Shop sales of the day (sample)|6310.00
+2024-07-15|Appointments of the day (sample)|15640.00
+2024-07-15|Shop sales of the day (sample)|3820.00
+2024-07-16|Appointments of the day (sample)|13300.00
+2024-07-16|Shop sales of the day (sample)|4390.00
+2024-07-17|Appointments of the day (sample)|15060.00
+2024-07-17|Shop sales of the day (sample)|3730.00
+2024-07-18|Appointments of the day (sample)|14910.00
+2024-07-18|Shop sales of the day (sample)|5000.00
+2024-07-19|Appointments of the day (sample)|15060.00
+2024-07-19|Shop sales of the day (sample)|4690.00
+2024-07-20|Appointments of the day (sample)|19740.00
+2024-07-20|Shop sales of the day (sample)|6200.00
+2024-07-22|Appointments of the day (sample)|14910.00
+2024-07-22|Shop sales of the day (sample)|3990.00
+2024-07-23|Appointments of the day (sample)|13450.00
+2024-07-23|Shop sales of the day (sample)|4910.00
+2024-07-24|Appointments of the day (sample)|15060.00
+2024-07-24|Shop sales of the day (sample)|3820.00
+2024-07-25|Appointments of the day (sample)|14040.00
+2024-07-25|Shop sales of the day (sample)|4960.00
+2024-07-26|Appointments of the day (sample)|14330.00
+2024-07-26|Shop sales of the day (sample)|3730.00
+2024-07-27|Appointments of the day (sample)|19920.00
+2024-07-27|Shop sales of the day (sample)|5590.00
+2024-07-29|Appointments of the day (sample)|15210.00
+2024-07-29|Shop sales of the day (sample)|4610.00
+2024-07-30|Appointments of the day (sample)|16080.00
+2024-07-30|Shop sales of the day (sample)|3730.00
+2024-07-31|Appointments of the day (sample)|15500.00
+2024-07-31|Shop sales of the day (sample)|4910.00
+2024-08-01|Appointments of the day (sample)|15010.00
+2024-08-01|Shop sales of the day (sample)|4210.00
+2024-08-02|Appointments of the day (sample)|12880.00
+2024-08-02|Shop sales of the day (sample)|3870.00
+2024-08-03|Appointments of the day (sample)|16460.00
+2024-08-03|Shop sales of the day (sample)|4510.00
+2024-08-05|Appointments of the day (sample)|15010.00
+2024-08-05|Shop sales of the day (sample)|4160.00
+2024-08-06|Appointments of the day (sample)|15570.00
+2024-08-06|Shop sales of the day (sample)|3950.00
+2024-08-07|Appointments of the day (sample)|14870.00
+2024-08-07|Shop sales of the day (sample)|4290.00
+2024-08-08|Appointments of the day (sample)|15290.00
+2024-08-08|Shop sales of the day (sample)|4670.00
+2024-08-09|Appointments of the day (sample)|13730.00
+2024-08-09|Shop sales of the day (sample)|4880.00
+2024-08-10|Appointments of the day (sample)|16280.00
+2024-08-10|Shop sales of the day (sample)|5950.00
+2024-08-12|Appointments of the day (sample)|13170.00
+2024-08-12|Shop sales of the day (sample)|4670.00
+2024-08-13|Appointments of the day (sample)|12880.00
+2024-08-13|Shop sales of the day (sample)|4630.00
+2024-08-14|Appointments of the day (sample)|13310.00
+2024-08-14|Shop sales of the day (sample)|4380.00
+2024-08-15|Appointments of the day (sample)|15010.00
+2024-08-15|Shop sales of the day (sample)|3820.00
+2024-08-16|Appointments of the day (sample)|14160.00
+2024-08-16|Shop sales of the day (sample)|4630.00
+2024-08-17|Appointments of the day (sample)|19470.00
+2024-08-17|Shop sales of the day (sample)|4510.00
+2024-08-19|Appointments of the day (sample)|14440.00
+2024-08-19|Shop sales of the day (sample)|3780.00
+2024-08-20|Appointments of the day (sample)|14870.00
+2024-08-20|Shop sales of the day (sample)|4420.00
+2024-08-21|Appointments of the day (sample)|13030.00
+2024-08-21|Shop sales of the day (sample)|4210.00
+2024-08-22|Appointments of the day (sample)|14300.00
+2024-08-22|Shop sales of the day (sample)|3610.00
+2024-08-23|Appointments of the day (sample)|15570.00
+2024-08-23|Shop sales of the day (sample)|4710.00
+2024-08-24|Appointments of the day (sample)|18940.00
+2024-08-24|Shop sales of the day (sample)|5580.00
+2024-08-26|Appointments of the day (sample)|13730.00
+2024-08-26|Shop sales of the day (sample)|4460.00
+2024-08-27|Appointments of the day (sample)|14580.00
+2024-08-27|Shop sales of the day (sample)|4210.00
+2024-08-28|Appointments of the day (sample)|12880.00
+2024-08-28|Shop sales of the day (sample)|4590.00
+2024-08-29|Appointments of the day (sample)|13730.00
+2024-08-29|Shop sales of the day (sample)|4500.00
+2024-08-30|Appointments of the day (sample)|15290.00
+2024-08-30|Shop sales of the day (sample)|3740.00
+2024-08-31|Appointments of the day (sample)|18230.00
+2024-08-31|Shop sales of the day (sample)|4620.00
+2024-09-02|Appointments of the day (sample)|16040.00
+2024-09-02|Shop sales of the day (sample)|3980.00
+2024-09-03|Appointments of the day (sample)|14430.00
+2024-09-03|Shop sales of the day (sample)|4240.00
+2024-09-04|Appointments of the day (sample)|16040.00
+2024-09-04|Shop sales of the day (sample)|4420.00
+2024-09-05|Appointments of the day (sample)|16040.00
+2024-09-05|Shop sales of the day (sample)|4290.00
+2024-09-06|Appointments of the day (sample)|15890.00
+2024-09-06|Shop sales of the day (sample)|4590.00
+2024-09-07|Appointments of the day (sample)|18590.00
+2024-09-07|Shop sales of the day (sample)|5960.00
+2024-09-09|Appointments of the day (sample)|13710.00
+2024-09-09|Shop sales of the day (sample)|4640.00
+2024-09-10|Appointments of the day (sample)|15750.00
+2024-09-10|Shop sales of the day (sample)|4290.00
+2024-09-11|Appointments of the day (sample)|13410.00
+2024-09-11|Shop sales of the day (sample)|4940.00
+2024-09-12|Appointments of the day (sample)|13850.00
+2024-09-12|Shop sales of the day (sample)|4990.00
+2024-09-13|Appointments of the day (sample)|14290.00
+2024-09-13|Shop sales of the day (sample)|4330.00
+2024-09-14|Appointments of the day (sample)|18590.00
+2024-09-14|Shop sales of the day (sample)|6180.00
+2024-09-16|Appointments of the day (sample)|14000.00
+2024-09-16|Shop sales of the day (sample)|3850.00
+2024-09-17|Appointments of the day (sample)|15310.00
+2024-09-17|Shop sales of the day (sample)|4330.00
+2024-09-18|Appointments of the day (sample)|14000.00
+2024-09-18|Shop sales of the day (sample)|3850.00
+2024-09-19|Appointments of the day (sample)|14580.00
+2024-09-19|Shop sales of the day (sample)|4370.00
+2024-09-20|Appointments of the day (sample)|15160.00
+2024-09-20|Shop sales of the day (sample)|4510.00
+2024-09-21|Appointments of the day (sample)|16950.00
+2024-09-21|Shop sales of the day (sample)|5030.00
+2024-09-23|Appointments of the day (sample)|13270.00
+2024-09-23|Shop sales of the day (sample)|4510.00
+2024-09-24|Appointments of the day (sample)|16040.00
+2024-09-24|Shop sales of the day (sample)|4110.00
+2024-09-25|Appointments of the day (sample)|15600.00
+2024-09-25|Shop sales of the day (sample)|4020.00
+2024-09-26|Appointments of the day (sample)|14290.00
+2024-09-26|Shop sales of the day (sample)|5030.00
+2024-09-27|Appointments of the day (sample)|13270.00
+2024-09-27|Shop sales of the day (sample)|4590.00
+2024-09-28|Appointments of the day (sample)|19500.00
+2024-09-28|Shop sales of the day (sample)|4760.00
+2024-09-30|Appointments of the day (sample)|14430.00
+2024-09-30|Shop sales of the day (sample)|4070.00
+2024-10-01|Appointments of the day (sample)|17270.00
+2024-10-01|Shop sales of the day (sample)|5290.00
+2024-10-02|Appointments of the day (sample)|16900.00
+2024-10-02|Shop sales of the day (sample)|5790.00
+2024-10-03|Appointments of the day (sample)|18550.00
+2024-10-03|Shop sales of the day (sample)|5790.00
+2024-10-04|Appointments of the day (sample)|18550.00
+2024-10-04|Shop sales of the day (sample)|4790.00
+2024-10-05|Appointments of the day (sample)|24570.00
+2024-10-05|Shop sales of the day (sample)|7580.00
+2024-10-07|Appointments of the day (sample)|18550.00
+2024-10-07|Shop sales of the day (sample)|4910.00
+2024-10-08|Appointments of the day (sample)|19660.00
+2024-10-08|Shop sales of the day (sample)|4960.00
+2024-10-09|Appointments of the day (sample)|16900.00
+2024-10-09|Shop sales of the day (sample)|4850.00
+2024-10-10|Appointments of the day (sample)|18740.00
+2024-10-10|Shop sales of the day (sample)|5570.00
+2024-10-11|Appointments of the day (sample)|18920.00
+2024-10-11|Shop sales of the day (sample)|5240.00
+2024-10-12|Appointments of the day (sample)|22960.00
+2024-10-12|Shop sales of the day (sample)|7850.00
+2024-10-14|Appointments of the day (sample)|20210.00
+2024-10-14|Shop sales of the day (sample)|4850.00
+2024-10-15|Appointments of the day (sample)|17080.00
+2024-10-15|Shop sales of the day (sample)|4790.00
+2024-10-16|Appointments of the day (sample)|18740.00
+2024-10-16|Shop sales of the day (sample)|6120.00
+2024-10-17|Appointments of the day (sample)|18920.00
+2024-10-17|Shop sales of the day (sample)|5180.00
+2024-10-18|Appointments of the day (sample)|18920.00
+2024-10-18|Shop sales of the day (sample)|4680.00
+2024-10-19|Appointments of the day (sample)|20670.00
+2024-10-19|Shop sales of the day (sample)|6540.00
+2024-10-21|Appointments of the day (sample)|17640.00
+2024-10-21|Shop sales of the day (sample)|4850.00
+2024-10-22|Appointments of the day (sample)|18550.00
+2024-10-22|Shop sales of the day (sample)|6280.00
+2024-10-23|Appointments of the day (sample)|18920.00
+2024-10-23|Shop sales of the day (sample)|5680.00
+2024-10-24|Appointments of the day (sample)|18550.00
+2024-10-24|Shop sales of the day (sample)|5510.00
+2024-10-25|Appointments of the day (sample)|17080.00
+2024-10-25|Shop sales of the day (sample)|5510.00
+2024-10-26|Appointments of the day (sample)|22040.00
+2024-10-26|Shop sales of the day (sample)|5990.00
+2024-10-28|Appointments of the day (sample)|18550.00
+2024-10-28|Shop sales of the day (sample)|6060.00
+2024-10-29|Appointments of the day (sample)|20210.00
+2024-10-29|Shop sales of the day (sample)|5620.00
+2024-10-30|Appointments of the day (sample)|17270.00
+2024-10-30|Shop sales of the day (sample)|5570.00
+2024-10-31|Appointments of the day (sample)|19470.00
+2024-10-31|Shop sales of the day (sample)|6230.00
+2024-11-01|Appointments of the day (sample)|16250.00
+2024-11-01|Shop sales of the day (sample)|4980.00
+2024-11-02|Appointments of the day (sample)|23520.00
+2024-11-02|Shop sales of the day (sample)|6420.00
+2024-11-04|Appointments of the day (sample)|16940.00
+2024-11-04|Shop sales of the day (sample)|4410.00
+2024-11-05|Appointments of the day (sample)|17790.00
+2024-11-05|Shop sales of the day (sample)|5030.00
+2024-11-06|Appointments of the day (sample)|17280.00
+2024-11-06|Shop sales of the day (sample)|4570.00
+2024-11-07|Appointments of the day (sample)|17110.00
+2024-11-07|Shop sales of the day (sample)|4520.00
+2024-11-08|Appointments of the day (sample)|17110.00
+2024-11-08|Shop sales of the day (sample)|5750.00
+2024-11-09|Appointments of the day (sample)|23520.00
+2024-11-09|Shop sales of the day (sample)|6540.00
+2024-11-11|Appointments of the day (sample)|17620.00
+2024-11-11|Shop sales of the day (sample)|5800.00
+2024-11-12|Appointments of the day (sample)|15400.00
+2024-11-12|Shop sales of the day (sample)|5650.00
+2024-11-13|Appointments of the day (sample)|15400.00
+2024-11-13|Shop sales of the day (sample)|5590.00
+2024-11-14|Appointments of the day (sample)|16940.00
+2024-11-14|Shop sales of the day (sample)|5590.00
+2024-11-15|Appointments of the day (sample)|15570.00
+2024-11-15|Shop sales of the day (sample)|5130.00
+2024-11-16|Appointments of the day (sample)|22670.00
+2024-11-16|Shop sales of the day (sample)|7120.00
+2024-11-18|Appointments of the day (sample)|15740.00
+2024-11-18|Shop sales of the day (sample)|4460.00
+2024-11-19|Appointments of the day (sample)|15740.00
+2024-11-19|Shop sales of the day (sample)|4670.00
+2024-11-20|Appointments of the day (sample)|15570.00
+2024-11-20|Shop sales of the day (sample)|4410.00
+2024-11-21|Appointments of the day (sample)|15400.00
+2024-11-21|Shop sales of the day (sample)|5440.00
+2024-11-22|Appointments of the day (sample)|17280.00
+2024-11-22|Shop sales of the day (sample)|5080.00
+2024-11-23|Appointments of the day (sample)|19890.00
+2024-11-23|Shop sales of the day (sample)|6480.00
+2024-11-25|Appointments of the day (sample)|18300.00
+2024-11-25|Shop sales of the day (sample)|4410.00
+2024-11-26|Appointments of the day (sample)|17450.00
+2024-11-26|Shop sales of the day (sample)|4880.00
+2024-11-27|Appointments of the day (sample)|18130.00
+2024-11-27|Shop sales of the day (sample)|5850.00
+2024-11-28|Appointments of the day (sample)|15570.00
+2024-11-28|Shop sales of the day (sample)|5850.00
+2024-11-29|Appointments of the day (sample)|18820.00
+2024-11-29|Shop sales of the day (sample)|5900.00
+2024-11-30|Appointments of the day (sample)|21810.00
+2024-11-30|Shop sales of the day (sample)|6670.00
+2024-12-02|Appointments of the day (sample)|19140.00
+2024-12-02|Shop sales of the day (sample)|5800.00
+2024-12-03|Appointments of the day (sample)|20590.00
+2024-12-03|Shop sales of the day (sample)|7110.00
+2024-12-04|Appointments of the day (sample)|19550.00
+2024-12-04|Shop sales of the day (sample)|6120.00
+2024-12-05|Appointments of the day (sample)|22670.00
+2024-12-05|Shop sales of the day (sample)|5800.00
+2024-12-06|Appointments of the day (sample)|22260.00
+2024-12-06|Shop sales of the day (sample)|5930.00
+2024-12-07|Appointments of the day (sample)|25740.00
+2024-12-07|Shop sales of the day (sample)|6710.00
+2024-12-09|Appointments of the day (sample)|19970.00
+2024-12-09|Shop sales of the day (sample)|5370.00
+2024-12-10|Appointments of the day (sample)|20590.00
+2024-12-10|Shop sales of the day (sample)|6860.00
+2024-12-11|Appointments of the day (sample)|19760.00
+2024-12-11|Shop sales of the day (sample)|5300.00
+2024-12-12|Appointments of the day (sample)|19340.00
+2024-12-12|Shop sales of the day (sample)|6680.00
+2024-12-13|Appointments of the day (sample)|20800.00
+2024-12-13|Shop sales of the day (sample)|7180.00
+2024-12-14|Appointments of the day (sample)|28600.00
+2024-12-14|Shop sales of the day (sample)|7020.00
+2024-12-16|Appointments of the day (sample)|19140.00
+2024-12-16|Shop sales of the day (sample)|5300.00
+2024-12-17|Appointments of the day (sample)|19140.00
+2024-12-17|Shop sales of the day (sample)|6180.00
+2024-12-18|Appointments of the day (sample)|22260.00
+2024-12-18|Shop sales of the day (sample)|6990.00
+2024-12-19|Appointments of the day (sample)|19140.00
+2024-12-19|Shop sales of the day (sample)|6240.00
+2024-12-20|Appointments of the day (sample)|20800.00
+2024-12-20|Shop sales of the day (sample)|6120.00
+2024-12-21|Appointments of the day (sample)|28600.00
+2024-12-21|Shop sales of the day (sample)|8500.00
+2024-12-23|Appointments of the day (sample)|21010.00
+2024-12-23|Shop sales of the day (sample)|6740.00
+2024-12-24|Appointments of the day (sample)|20180.00
+2024-12-24|Shop sales of the day (sample)|5300.00
+2024-12-25|Appointments of the day (sample)|19550.00
+2024-12-25|Shop sales of the day (sample)|5800.00
+2024-12-26|Appointments of the day (sample)|22880.00
+2024-12-26|Shop sales of the day (sample)|6680.00
+2024-12-27|Appointments of the day (sample)|19340.00
+2024-12-27|Shop sales of the day (sample)|5870.00
+2024-12-28|Appointments of the day (sample)|26000.00
+2024-12-28|Shop sales of the day (sample)|8810.00
+2024-12-30|Appointments of the day (sample)|21220.00
+2024-12-30|Shop sales of the day (sample)|5490.00
+2024-12-31|Appointments of the day (sample)|21630.00
+2024-12-31|Shop sales of the day (sample)|7110.00
+2025-01-01|Appointments of the day (sample)|17670.00
+2025-01-01|Shop sales of the day (sample)|4570.00
+2025-01-02|Appointments of the day (sample)|15220.00
+2025-01-02|Shop sales of the day (sample)|4610.00
+2025-01-03|Appointments of the day (sample)|15710.00
+2025-01-03|Shop sales of the day (sample)|5400.00
+2025-01-04|Appointments of the day (sample)|19020.00
+2025-01-04|Shop sales of the day (sample)|5830.00
+2025-01-06|Appointments of the day (sample)|16360.00
+2025-01-06|Shop sales of the day (sample)|4810.00
+2025-01-07|Appointments of the day (sample)|18000.00
+2025-01-07|Shop sales of the day (sample)|4470.00
+2025-01-08|Appointments of the day (sample)|18000.00
+2025-01-08|Shop sales of the day (sample)|5010.00
+2025-01-09|Appointments of the day (sample)|17670.00
+2025-01-09|Shop sales of the day (sample)|4270.00
+2025-01-10|Appointments of the day (sample)|17020.00
+2025-01-10|Shop sales of the day (sample)|4570.00
+2025-01-11|Appointments of the day (sample)|20460.00
+2025-01-11|Shop sales of the day (sample)|6380.00
+2025-01-13|Appointments of the day (sample)|15220.00
+2025-01-13|Shop sales of the day (sample)|4910.00
+2025-01-14|Appointments of the day (sample)|15380.00
+2025-01-14|Shop sales of the day (sample)|5650.00
+2025-01-15|Appointments of the day (sample)|15380.00
+2025-01-15|Shop sales of the day (sample)|4220.00
+2025-01-16|Appointments of the day (sample)|17510.00
+2025-01-16|Shop sales of the day (sample)|4960.00
+2025-01-17|Appointments of the day (sample)|15220.00
+2025-01-17|Shop sales of the day (sample)|5450.00
+2025-01-18|Appointments of the day (sample)|21480.00
+2025-01-18|Shop sales of the day (sample)|5520.00
+2025-01-20|Appointments of the day (sample)|15220.00
+2025-01-20|Shop sales of the day (sample)|4270.00
+2025-01-21|Appointments of the day (sample)|16690.00
+2025-01-21|Shop sales of the day (sample)|4420.00
+2025-01-22|Appointments of the day (sample)|17350.00
+2025-01-22|Shop sales of the day (sample)|4860.00
+2025-01-23|Appointments of the day (sample)|15550.00
+2025-01-23|Shop sales of the day (sample)|5600.00
+2025-01-24|Appointments of the day (sample)|15220.00
+2025-01-24|Shop sales of the day (sample)|5200.00
+2025-01-25|Appointments of the day (sample)|21480.00
+2025-01-25|Shop sales of the day (sample)|6750.00
+2025-01-27|Appointments of the day (sample)|14730.00
+2025-01-27|Shop sales of the day (sample)|4960.00
+2025-01-28|Appointments of the day (sample)|15220.00
+2025-01-28|Shop sales of the day (sample)|5250.00
+2025-01-29|Appointments of the day (sample)|16690.00
+2025-01-29|Shop sales of the day (sample)|5400.00
+2025-01-30|Appointments of the day (sample)|17840.00
+2025-01-30|Shop sales of the day (sample)|5400.00
+2025-01-31|Appointments of the day (sample)|15380.00
+2025-01-31|Shop sales of the day (sample)|4660.00
+2025-02-01|Appointments of the day (sample)|18220.00
+2025-02-01|Shop sales of the day (sample)|4800.00
+2025-02-03|Appointments of the day (sample)|13840.00
+2025-02-03|Shop sales of the day (sample)|3880.00
+2025-02-04|Appointments of the day (sample)|14130.00
+2025-02-04|Shop sales of the day (sample)|3790.00
+2025-02-05|Appointments of the day (sample)|15320.00
+2025-02-05|Shop sales of the day (sample)|3970.00
+2025-02-06|Appointments of the day (sample)|15320.00
+2025-02-06|Shop sales of the day (sample)|4730.00
+2025-02-07|Appointments of the day (sample)|15770.00
+2025-02-07|Shop sales of the day (sample)|3840.00
+2025-02-08|Appointments of the day (sample)|20080.00
+2025-02-08|Shop sales of the day (sample)|6420.00
+2025-02-10|Appointments of the day (sample)|15470.00
+2025-02-10|Shop sales of the day (sample)|4150.00
+2025-02-11|Appointments of the day (sample)|13980.00
+2025-02-11|Shop sales of the day (sample)|5130.00
+2025-02-12|Appointments of the day (sample)|15030.00
+2025-02-12|Shop sales of the day (sample)|4420.00
+2025-02-13|Appointments of the day (sample)|14730.00
+2025-02-13|Shop sales of the day (sample)|4820.00
+2025-02-14|Appointments of the day (sample)|14580.00
+2025-02-14|Shop sales of the day (sample)|5090.00
+2025-02-15|Appointments of the day (sample)|19340.00
+2025-02-15|Shop sales of the day (sample)|6190.00
+2025-02-17|Appointments of the day (sample)|13540.00
+2025-02-17|Shop sales of the day (sample)|5040.00
+2025-02-18|Appointments of the day (sample)|14430.00
+2025-02-18|Shop sales of the day (sample)|5090.00
+2025-02-19|Appointments of the day (sample)|16220.00
+2025-02-19|Shop sales of the day (sample)|5130.00
+2025-02-20|Appointments of the day (sample)|15920.00
+2025-02-20|Shop sales of the day (sample)|4950.00
+2025-02-21|Appointments of the day (sample)|13840.00
+2025-02-21|Shop sales of the day (sample)|3970.00
+2025-02-22|Appointments of the day (sample)|19150.00
+2025-02-22|Shop sales of the day (sample)|5410.00
+2025-02-24|Appointments of the day (sample)|13390.00
+2025-02-24|Shop sales of the day (sample)|5090.00
+2025-02-25|Appointments of the day (sample)|15030.00
+2025-02-25|Shop sales of the day (sample)|4550.00
+2025-02-26|Appointments of the day (sample)|13690.00
+2025-02-26|Shop sales of the day (sample)|3930.00
+2025-02-27|Appointments of the day (sample)|14130.00
+2025-02-27|Shop sales of the day (sample)|4420.00
+2025-02-28|Appointments of the day (sample)|14280.00
+2025-02-28|Shop sales of the day (sample)|4820.00
+2025-03-01|Appointments of the day (sample)|24380.00
+2025-03-01|Shop sales of the day (sample)|7750.00
+2025-03-03|Appointments of the day (sample)|20670.00
+2025-03-03|Shop sales of the day (sample)|6030.00
+2025-03-04|Appointments of the day (sample)|20860.00
+2025-03-04|Shop sales of the day (sample)|6320.00
+2025-03-05|Appointments of the day (sample)|19890.00
+2025-03-05|Shop sales of the day (sample)|6080.00
+2025-03-06|Appointments of the day (sample)|18160.00
+2025-03-06|Shop sales of the day (sample)|5560.00
+2025-03-07|Appointments of the day (sample)|18930.00
+2025-03-07|Shop sales of the day (sample)|6550.00
+2025-03-08|Appointments of the day (sample)|25350.00
+2025-03-08|Shop sales of the day (sample)|7890.00
+2025-03-10|Appointments of the day (sample)|20090.00
+2025-03-10|Shop sales of the day (sample)|6320.00
+2025-03-11|Appointments of the day (sample)|20470.00
+2025-03-11|Shop sales of the day (sample)|5270.00
+2025-03-12|Appointments of the day (sample)|17380.00
+2025-03-12|Shop sales of the day (sample)|6320.00
+2025-03-13|Appointments of the day (sample)|19510.00
+2025-03-13|Shop sales of the day (sample)|6030.00
+2025-03-14|Appointments of the day (sample)|20470.00
+2025-03-14|Shop sales of the day (sample)|6660.00
+2025-03-15|Appointments of the day (sample)|24870.00
+2025-03-15|Shop sales of the day (sample)|8180.00
+2025-03-17|Appointments of the day (sample)|20860.00
+2025-03-17|Shop sales of the day (sample)|6080.00
+2025-03-18|Appointments of the day (sample)|18350.00
+2025-03-18|Shop sales of the day (sample)|6140.00
+2025-03-19|Appointments of the day (sample)|18160.00
+2025-03-19|Shop sales of the day (sample)|5850.00
+2025-03-20|Appointments of the day (sample)|18730.00
+2025-03-20|Shop sales of the day (sample)|4930.00
+2025-03-21|Appointments of the day (sample)|20470.00
+2025-03-21|Shop sales of the day (sample)|5270.00
+2025-03-22|Appointments of the day (sample)|21970.00
+2025-03-22|Shop sales of the day (sample)|6880.00
+2025-03-24|Appointments of the day (sample)|21250.00
+2025-03-24|Shop sales of the day (sample)|4980.00
+2025-03-25|Appointments of the day (sample)|19510.00
+2025-03-25|Shop sales of the day (sample)|5790.00
+2025-03-26|Appointments of the day (sample)|18930.00
+2025-03-26|Shop sales of the day (sample)|4980.00
+2025-03-27|Appointments of the day (sample)|19700.00
+2025-03-27|Shop sales of the day (sample)|4930.00
+2025-03-28|Appointments of the day (sample)|20670.00
+2025-03-28|Shop sales of the day (sample)|6260.00
+2025-03-29|Appointments of the day (sample)|23660.00
+2025-03-29|Shop sales of the day (sample)|6880.00
+2025-03-31|Appointments of the day (sample)|19120.00
+2025-03-31|Shop sales of the day (sample)|5390.00
+2025-04-01|Appointments of the day (sample)|19120.00
+2025-04-01|Shop sales of the day (sample)|5050.00
+2025-04-02|Appointments of the day (sample)|19120.00
+2025-04-02|Shop sales of the day (sample)|6000.00
+2025-04-03|Appointments of the day (sample)|18940.00
+2025-04-03|Shop sales of the day (sample)|4470.00
+2025-04-04|Appointments of the day (sample)|19290.00
+2025-04-04|Shop sales of the day (sample)|5890.00
+2025-04-05|Appointments of the day (sample)|24120.00
+2025-04-05|Shop sales of the day (sample)|6310.00
+2025-04-07|Appointments of the day (sample)|17710.00
+2025-04-07|Shop sales of the day (sample)|4680.00
+2025-04-08|Appointments of the day (sample)|18940.00
+2025-04-08|Shop sales of the day (sample)|5370.00
+2025-04-09|Appointments of the day (sample)|18420.00
+2025-04-09|Shop sales of the day (sample)|6050.00
+2025-04-10|Appointments of the day (sample)|17540.00
+2025-04-10|Shop sales of the day (sample)|5630.00
+2025-04-11|Appointments of the day (sample)|17360.00
+2025-04-11|Shop sales of the day (sample)|4840.00
+2025-04-12|Appointments of the day (sample)|24120.00
+2025-04-12|Shop sales of the day (sample)|6050.00
+2025-04-14|Appointments of the day (sample)|15960.00
+2025-04-14|Shop sales of the day (sample)|4840.00
+2025-04-15|Appointments of the day (sample)|18420.00
+2025-04-15|Shop sales of the day (sample)|5050.00
+2025-04-16|Appointments of the day (sample)|17890.00
+2025-04-16|Shop sales of the day (sample)|4630.00
+2025-04-17|Appointments of the day (sample)|16310.00
+2025-04-17|Shop sales of the day (sample)|4840.00
+2025-04-18|Appointments of the day (sample)|19120.00
+2025-04-18|Shop sales of the day (sample)|4840.00
+2025-04-19|Appointments of the day (sample)|24120.00
+2025-04-19|Shop sales of the day (sample)|6120.00
+2025-04-21|Appointments of the day (sample)|17190.00
+2025-04-21|Shop sales of the day (sample)|5470.00
+2025-04-22|Appointments of the day (sample)|18940.00
+2025-04-22|Shop sales of the day (sample)|4890.00
+2025-04-23|Appointments of the day (sample)|16490.00
+2025-04-23|Shop sales of the day (sample)|5000.00
+2025-04-24|Appointments of the day (sample)|15790.00
+2025-04-24|Shop sales of the day (sample)|4680.00
+2025-04-25|Appointments of the day (sample)|17890.00
+2025-04-25|Shop sales of the day (sample)|4630.00
+2025-04-26|Appointments of the day (sample)|23680.00
+2025-04-26|Shop sales of the day (sample)|7370.00
+2025-04-28|Appointments of the day (sample)|18420.00
+2025-04-28|Shop sales of the day (sample)|5210.00
+2025-04-29|Appointments of the day (sample)|15960.00
+2025-04-29|Shop sales of the day (sample)|5740.00
+2025-04-30|Appointments of the day (sample)|19120.00
+2025-04-30|Shop sales of the day (sample)|5420.00
+2025-05-01|Appointments of the day (sample)|19290.00
+2025-05-01|Shop sales of the day (sample)|5980.00
+2025-05-02|Appointments of the day (sample)|22290.00
+2025-05-02|Shop sales of the day (sample)|5980.00
+2025-05-03|Appointments of the day (sample)|27870.00
+2025-05-03|Shop sales of the day (sample)|7230.00
+2025-05-05|Appointments of the day (sample)|21440.00
+2025-05-05|Shop sales of the day (sample)|6300.00
+2025-05-06|Appointments of the day (sample)|22940.00
+2025-05-06|Shop sales of the day (sample)|6950.00
+2025-05-07|Appointments of the day (sample)|22510.00
+2025-05-07|Shop sales of the day (sample)|6300.00
+2025-05-08|Appointments of the day (sample)|20580.00
+2025-05-08|Shop sales of the day (sample)|5790.00
+2025-05-09|Appointments of the day (sample)|21870.00
+2025-05-09|Shop sales of the day (sample)|5850.00
+2025-05-10|Appointments of the day (sample)|24380.00
+2025-05-10|Shop sales of the day (sample)|6990.00
+2025-05-12|Appointments of the day (sample)|20150.00
+2025-05-12|Shop sales of the day (sample)|6500.00
+2025-05-13|Appointments of the day (sample)|19720.00
+2025-05-13|Shop sales of the day (sample)|5920.00
+2025-05-14|Appointments of the day (sample)|23150.00
+2025-05-14|Shop sales of the day (sample)|6750.00
+2025-05-15|Appointments of the day (sample)|23580.00
+2025-05-15|Shop sales of the day (sample)|6170.00
+2025-05-16|Appointments of the day (sample)|23150.00
+2025-05-16|Shop sales of the day (sample)|6620.00
+2025-05-17|Appointments of the day (sample)|24650.00
+2025-05-17|Shop sales of the day (sample)|6830.00
+2025-05-19|Appointments of the day (sample)|20790.00
+2025-05-19|Shop sales of the day (sample)|6050.00
+2025-05-20|Appointments of the day (sample)|20790.00
+2025-05-20|Shop sales of the day (sample)|5920.00
+2025-05-21|Appointments of the day (sample)|23370.00
+2025-05-21|Shop sales of the day (sample)|5470.00
+2025-05-22|Appointments of the day (sample)|22290.00
+2025-05-22|Shop sales of the day (sample)|6110.00
+2025-05-23|Appointments of the day (sample)|20150.00
+2025-05-23|Shop sales of the day (sample)|5600.00
+2025-05-24|Appointments of the day (sample)|27870.00
+2025-05-24|Shop sales of the day (sample)|9080.00
+2025-05-26|Appointments of the day (sample)|19940.00
+2025-05-26|Shop sales of the day (sample)|6170.00
+2025-05-27|Appointments of the day (sample)|22940.00
+2025-05-27|Shop sales of the day (sample)|6820.00
+2025-05-28|Appointments of the day (sample)|21650.00
+2025-05-28|Shop sales of the day (sample)|6820.00
+2025-05-29|Appointments of the day (sample)|19940.00
+2025-05-29|Shop sales of the day (sample)|5920.00
+2025-05-30|Appointments of the day (sample)|19290.00
+2025-05-30|Shop sales of the day (sample)|6820.00
+2025-05-31|Appointments of the day (sample)|28140.00
+2025-05-31|Shop sales of the day (sample)|6910.00
+2025-06-02|Appointments of the day (sample)|20100.00
+2025-06-02|Shop sales of the day (sample)|5520.00
+2025-06-03|Appointments of the day (sample)|17260.00
+2025-06-03|Shop sales of the day (sample)|5410.00
+2025-06-04|Appointments of the day (sample)|18210.00
+2025-06-04|Shop sales of the day (sample)|5350.00
+2025-06-05|Appointments of the day (sample)|20670.00
+2025-06-05|Shop sales of the day (sample)|5290.00
+2025-06-06|Appointments of the day (sample)|20290.00
+2025-06-06|Shop sales of the day (sample)|5460.00
+2025-06-07|Appointments of the day (sample)|23470.00
+2025-06-07|Shop sales of the day (sample)|6120.00
+2025-06-09|Appointments of the day (sample)|17260.00
+2025-06-09|Shop sales of the day (sample)|5230.00
+2025-06-10|Appointments of the day (sample)|19350.00
+2025-06-10|Shop sales of the day (sample)|5750.00
+2025-06-11|Appointments of the day (sample)|19910.00
+2025-06-11|Shop sales of the day (sample)|6320.00
+2025-06-12|Appointments of the day (sample)|17450.00
+2025-06-12|Shop sales of the day (sample)|6320.00
+2025-06-13|Appointments of the day (sample)|17830.00
+2025-06-13|Shop sales of the day (sample)|4950.00
+2025-06-14|Appointments of the day (sample)|23470.00
+2025-06-14|Shop sales of the day (sample)|7820.00
+2025-06-16|Appointments of the day (sample)|18020.00
+2025-06-16|Shop sales of the day (sample)|6260.00
+2025-06-17|Appointments of the day (sample)|17640.00
+2025-06-17|Shop sales of the day (sample)|5580.00
+2025-06-18|Appointments of the day (sample)|20480.00
+2025-06-18|Shop sales of the day (sample)|6540.00
+2025-06-19|Appointments of the day (sample)|19720.00
+2025-06-19|Shop sales of the day (sample)|5800.00
+2025-06-20|Appointments of the day (sample)|18210.00
+2025-06-20|Shop sales of the day (sample)|5460.00
+2025-06-21|Appointments of the day (sample)|22050.00
+2025-06-21|Shop sales of the day (sample)|7330.00
+2025-06-23|Appointments of the day (sample)|19350.00
+2025-06-23|Shop sales of the day (sample)|4840.00
+2025-06-24|Appointments of the day (sample)|20670.00
+2025-06-24|Shop sales of the day (sample)|6140.00
+2025-06-25|Appointments of the day (sample)|20100.00
+2025-06-25|Shop sales of the day (sample)|5920.00
+2025-06-26|Appointments of the day (sample)|18210.00
+2025-06-26|Shop sales of the day (sample)|4840.00
+2025-06-27|Appointments of the day (sample)|18590.00
+2025-06-27|Shop sales of the day (sample)|5920.00
+2025-06-28|Appointments of the day (sample)|23470.00
+2025-06-28|Shop sales of the day (sample)|7040.00
+2025-06-30|Appointments of the day (sample)|19350.00
+2025-06-30|Shop sales of the day (sample)|6090.00
+2025-07-01|Appointments of the day (sample)|16980.00
+2025-07-01|Shop sales of the day (sample)|4860.00
+2025-07-02|Appointments of the day (sample)|14920.00
+2025-07-02|Shop sales of the day (sample)|4950.00
+2025-07-03|Appointments of the day (sample)|16660.00
+2025-07-03|Shop sales of the day (sample)|5430.00
+2025-07-04|Appointments of the day (sample)|15080.00
+2025-07-04|Shop sales of the day (sample)|4090.00
+2025-07-05|Appointments of the day (sample)|19640.00
+2025-07-05|Shop sales of the day (sample)|5300.00
+2025-07-07|Appointments of the day (sample)|15710.00
+2025-07-07|Shop sales of the day (sample)|4620.00
+2025-07-08|Appointments of the day (sample)|16980.00
+2025-07-08|Shop sales of the day (sample)|5050.00
+2025-07-09|Appointments of the day (sample)|17140.00
+2025-07-09|Shop sales of the day (sample)|5140.00
+2025-07-10|Appointments of the day (sample)|16500.00
+2025-07-10|Shop sales of the day (sample)|4190.00
+2025-07-11|Appointments of the day (sample)|17460.00
+2025-07-11|Shop sales of the day (sample)|5380.00
+2025-07-12|Appointments of the day (sample)|20630.00
+2025-07-12|Shop sales of the day (sample)|6780.00
+2025-07-14|Appointments of the day (sample)|15390.00
+2025-07-14|Shop sales of the day (sample)|4140.00
+2025-07-15|Appointments of the day (sample)|16190.00
+2025-07-15|Shop sales of the day (sample)|5140.00
+2025-07-16|Appointments of the day (sample)|15710.00
+2025-07-16|Shop sales of the day (sample)|4620.00
+2025-07-17|Appointments of the day (sample)|16340.00
+2025-07-17|Shop sales of the day (sample)|4570.00
+2025-07-18|Appointments of the day (sample)|16500.00
+2025-07-18|Shop sales of the day (sample)|5240.00
+2025-07-19|Appointments of the day (sample)|18450.00
+2025-07-19|Shop sales of the day (sample)|6370.00
+2025-07-21|Appointments of the day (sample)|17140.00
+2025-07-21|Shop sales of the day (sample)|4050.00
+2025-07-22|Appointments of the day (sample)|14600.00
+2025-07-22|Shop sales of the day (sample)|5140.00
+2025-07-23|Appointments of the day (sample)|15550.00
+2025-07-23|Shop sales of the day (sample)|4950.00
+2025-07-24|Appointments of the day (sample)|15390.00
+2025-07-24|Shop sales of the day (sample)|5470.00
+2025-07-25|Appointments of the day (sample)|15710.00
+2025-07-25|Shop sales of the day (sample)|4900.00
+2025-07-26|Appointments of the day (sample)|19040.00
+2025-07-26|Shop sales of the day (sample)|5420.00
+2025-07-28|Appointments of the day (sample)|15710.00
+2025-07-28|Shop sales of the day (sample)|4480.00
+2025-07-29|Appointments of the day (sample)|16030.00
+2025-07-29|Shop sales of the day (sample)|5280.00
+2025-07-30|Appointments of the day (sample)|16820.00
+2025-07-30|Shop sales of the day (sample)|4570.00
+2025-07-31|Appointments of the day (sample)|16190.00
+2025-07-31|Shop sales of the day (sample)|5240.00
+2025-08-01|Appointments of the day (sample)|18390.00
+2025-08-01|Shop sales of the day (sample)|4650.00
+2025-08-02|Appointments of the day (sample)|19580.00
+2025-08-02|Shop sales of the day (sample)|5430.00
+2025-08-04|Appointments of the day (sample)|18730.00
+2025-08-04|Shop sales of the day (sample)|5060.00
+2025-08-05|Appointments of the day (sample)|18220.00
+2025-08-05|Shop sales of the day (sample)|4950.00
+2025-08-06|Appointments of the day (sample)|15660.00
+2025-08-06|Shop sales of the day (sample)|5060.00
+2025-08-07|Appointments of the day (sample)|17540.00
+2025-08-07|Shop sales of the day (sample)|4750.00
+2025-08-08|Appointments of the day (sample)|15660.00
+2025-08-08|Shop sales of the day (sample)|5620.00
+2025-08-09|Appointments of the day (sample)|22980.00
+2025-08-09|Shop sales of the day (sample)|6640.00
+2025-08-11|Appointments of the day (sample)|18560.00
+2025-08-11|Shop sales of the day (sample)|5410.00
+2025-08-12|Appointments of the day (sample)|16520.00
+2025-08-12|Shop sales of the day (sample)|5210.00
+2025-08-13|Appointments of the day (sample)|17880.00
+2025-08-13|Shop sales of the day (sample)|5110.00
+2025-08-14|Appointments of the day (sample)|18050.00
+2025-08-14|Shop sales of the day (sample)|5520.00
+2025-08-15|Appointments of the day (sample)|16690.00
+2025-08-15|Shop sales of the day (sample)|4800.00
+2025-08-16|Appointments of the day (sample)|19790.00
+2025-08-16|Shop sales of the day (sample)|7150.00
+2025-08-18|Appointments of the day (sample)|18050.00
+2025-08-18|Shop sales of the day (sample)|5260.00
+2025-08-19|Appointments of the day (sample)|16520.00
+2025-08-19|Shop sales of the day (sample)|4700.00
+2025-08-20|Appointments of the day (sample)|16340.00
+2025-08-20|Shop sales of the day (sample)|4550.00
+2025-08-21|Appointments of the day (sample)|18730.00
+2025-08-21|Shop sales of the day (sample)|5620.00
+2025-08-22|Appointments of the day (sample)|18730.00
+2025-08-22|Shop sales of the day (sample)|5470.00
+2025-08-23|Appointments of the day (sample)|21070.00
+2025-08-23|Shop sales of the day (sample)|5680.00
+2025-08-25|Appointments of the day (sample)|17030.00
+2025-08-25|Shop sales of the day (sample)|5210.00
+2025-08-26|Appointments of the day (sample)|16520.00
+2025-08-26|Shop sales of the day (sample)|4550.00
+2025-08-27|Appointments of the day (sample)|17710.00
+2025-08-27|Shop sales of the day (sample)|5820.00
+2025-08-28|Appointments of the day (sample)|16340.00
+2025-08-28|Shop sales of the day (sample)|5060.00
+2025-08-29|Appointments of the day (sample)|17710.00
+2025-08-29|Shop sales of the day (sample)|4700.00
+2025-08-30|Appointments of the day (sample)|22770.00
+2025-08-30|Shop sales of the day (sample)|6770.00
+2025-09-01|Appointments of the day (sample)|15700.00
+2025-09-01|Shop sales of the day (sample)|5500.00
+2025-09-02|Appointments of the day (sample)|16030.00
+2025-09-02|Shop sales of the day (sample)|4810.00
+2025-09-03|Appointments of the day (sample)|16030.00
+2025-09-03|Shop sales of the day (sample)|5160.00
+2025-09-04|Appointments of the day (sample)|17030.00
+2025-09-04|Shop sales of the day (sample)|4660.00
+2025-09-05|Appointments of the day (sample)|18180.00
+2025-09-05|Shop sales of the day (sample)|5160.00
+2025-09-06|Appointments of the day (sample)|20660.00
+2025-09-06|Shop sales of the day (sample)|5520.00
+2025-09-08|Appointments of the day (sample)|16200.00
+2025-09-08|Shop sales of the day (sample)|5650.00
+2025-09-09|Appointments of the day (sample)|18180.00
+2025-09-09|Shop sales of the day (sample)|5450.00
+2025-09-10|Appointments of the day (sample)|15040.00
+2025-09-10|Shop sales of the day (sample)|5210.00
+2025-09-11|Appointments of the day (sample)|15540.00
+2025-09-11|Shop sales of the day (sample)|4510.00
+2025-09-12|Appointments of the day (sample)|15540.00
+2025-09-12|Shop sales of the day (sample)|4260.00
+2025-09-13|Appointments of the day (sample)|19220.00
+2025-09-13|Shop sales of the day (sample)|5580.00
+2025-09-15|Appointments of the day (sample)|17030.00
+2025-09-15|Shop sales of the day (sample)|4310.00
+2025-09-16|Appointments of the day (sample)|16360.00
+2025-09-16|Shop sales of the day (sample)|5700.00
+2025-09-17|Appointments of the day (sample)|17190.00
+2025-09-17|Shop sales of the day (sample)|4510.00
+2025-09-18|Appointments of the day (sample)|16700.00
+2025-09-18|Shop sales of the day (sample)|5410.00
+2025-09-19|Appointments of the day (sample)|17030.00
+2025-09-19|Shop sales of the day (sample)|4220.00
+2025-09-20|Appointments of the day (sample)|18800.00
+2025-09-20|Shop sales of the day (sample)|5830.00
+2025-09-22|Appointments of the day (sample)|17030.00
+2025-09-22|Shop sales of the day (sample)|4810.00
+2025-09-23|Appointments of the day (sample)|17030.00
+2025-09-23|Shop sales of the day (sample)|4310.00
+2025-09-24|Appointments of the day (sample)|17690.00
+2025-09-24|Shop sales of the day (sample)|5500.00
+2025-09-25|Appointments of the day (sample)|16700.00
+2025-09-25|Shop sales of the day (sample)|5600.00
+2025-09-26|Appointments of the day (sample)|17690.00
+2025-09-26|Shop sales of the day (sample)|4220.00
+2025-09-27|Appointments of the day (sample)|19630.00
+2025-09-27|Shop sales of the day (sample)|7130.00
+2025-09-29|Appointments of the day (sample)|16030.00
+2025-09-29|Shop sales of the day (sample)|5160.00
+2025-09-30|Appointments of the day (sample)|17030.00
+2025-09-30|Shop sales of the day (sample)|5060.00
+2025-10-01|Appointments of the day (sample)|18630.00
+2025-10-01|Shop sales of the day (sample)|4860.00
+2025-10-02|Appointments of the day (sample)|17690.00
+2025-10-02|Shop sales of the day (sample)|5930.00
+2025-10-03|Appointments of the day (sample)|17500.00
+2025-10-03|Shop sales of the day (sample)|6100.00
+2025-10-04|Appointments of the day (sample)|22350.00
+2025-10-04|Shop sales of the day (sample)|6350.00
+2025-10-06|Appointments of the day (sample)|19570.00
+2025-10-06|Shop sales of the day (sample)|5870.00
+2025-10-07|Appointments of the day (sample)|19950.00
+2025-10-07|Shop sales of the day (sample)|4910.00
+2025-10-08|Appointments of the day (sample)|19570.00
+2025-10-08|Shop sales of the day (sample)|5590.00
+2025-10-09|Appointments of the day (sample)|18440.00
+2025-10-09|Shop sales of the day (sample)|6320.00
+2025-10-10|Appointments of the day (sample)|19570.00
+2025-10-10|Shop sales of the day (sample)|5080.00
+2025-10-11|Appointments of the day (sample)|24230.00
+2025-10-11|Shop sales of the day (sample)|6000.00
+2025-10-13|Appointments of the day (sample)|17310.00
+2025-10-13|Shop sales of the day (sample)|5480.00
+2025-10-14|Appointments of the day (sample)|18250.00
+2025-10-14|Shop sales of the day (sample)|5650.00
+2025-10-15|Appointments of the day (sample)|17880.00
+2025-10-15|Shop sales of the day (sample)|5360.00
+2025-10-16|Appointments of the day (sample)|19380.00
+2025-10-16|Shop sales of the day (sample)|6210.00
+2025-10-17|Appointments of the day (sample)|18630.00
+2025-10-17|Shop sales of the day (sample)|5870.00
+2025-10-18|Appointments of the day (sample)|21410.00
+2025-10-18|Shop sales of the day (sample)|7200.00
+2025-10-20|Appointments of the day (sample)|20700.00
+2025-10-20|Shop sales of the day (sample)|5140.00
+2025-10-21|Appointments of the day (sample)|17690.00
+2025-10-21|Shop sales of the day (sample)|6440.00
+2025-10-22|Appointments of the day (sample)|20140.00
+2025-10-22|Shop sales of the day (sample)|5870.00
+2025-10-23|Appointments of the day (sample)|18820.00
+2025-10-23|Shop sales of the day (sample)|5870.00
+2025-10-24|Appointments of the day (sample)|18250.00
+2025-10-24|Shop sales of the day (sample)|6380.00
+2025-10-25|Appointments of the day (sample)|21640.00
+2025-10-25|Shop sales of the day (sample)|6420.00
+2025-10-27|Appointments of the day (sample)|19950.00
+2025-10-27|Shop sales of the day (sample)|6210.00
+2025-10-28|Appointments of the day (sample)|17310.00
+2025-10-28|Shop sales of the day (sample)|5700.00
+2025-10-29|Appointments of the day (sample)|20320.00
+2025-10-29|Shop sales of the day (sample)|4970.00
+2025-10-30|Appointments of the day (sample)|19380.00
+2025-10-30|Shop sales of the day (sample)|5530.00
+2025-10-31|Appointments of the day (sample)|20700.00
+2025-10-31|Shop sales of the day (sample)|5700.00
+2025-11-01|Appointments of the day (sample)|21770.00
+2025-11-01|Shop sales of the day (sample)|7610.00
+2025-11-03|Appointments of the day (sample)|20100.00
+2025-11-03|Shop sales of the day (sample)|5630.00
+2025-11-04|Appointments of the day (sample)|20480.00
+2025-11-04|Shop sales of the day (sample)|5050.00
+2025-11-05|Appointments of the day (sample)|18950.00
+2025-11-05|Shop sales of the day (sample)|6140.00
+2025-11-06|Appointments of the day (sample)|17230.00
+2025-11-06|Shop sales of the day (sample)|5910.00
+2025-11-07|Appointments of the day (sample)|17990.00
+2025-11-07|Shop sales of the day (sample)|5050.00
+2025-11-08|Appointments of the day (sample)|23920.00
+2025-11-08|Shop sales of the day (sample)|6680.00
+2025-11-10|Appointments of the day (sample)|18950.00
+2025-11-10|Shop sales of the day (sample)|4940.00
+2025-11-11|Appointments of the day (sample)|17420.00
+2025-11-11|Shop sales of the day (sample)|6090.00
+2025-11-12|Appointments of the day (sample)|17230.00
+2025-11-12|Shop sales of the day (sample)|6030.00
+2025-11-13|Appointments of the day (sample)|17990.00
+2025-11-13|Shop sales of the day (sample)|5340.00
+2025-11-14|Appointments of the day (sample)|17800.00
+2025-11-14|Shop sales of the day (sample)|6140.00
+2025-11-15|Appointments of the day (sample)|23450.00
+2025-11-15|Shop sales of the day (sample)|6530.00
+2025-11-17|Appointments of the day (sample)|17610.00
+2025-11-17|Shop sales of the day (sample)|6550.00
+2025-11-18|Appointments of the day (sample)|18570.00
+2025-11-18|Shop sales of the day (sample)|6600.00
+2025-11-19|Appointments of the day (sample)|19520.00
+2025-11-19|Shop sales of the day (sample)|5910.00
+2025-11-20|Appointments of the day (sample)|18760.00
+2025-11-20|Shop sales of the day (sample)|6200.00
+2025-11-21|Appointments of the day (sample)|17610.00
+2025-11-21|Shop sales of the day (sample)|5340.00
+2025-11-22|Appointments of the day (sample)|22010.00
+2025-11-22|Shop sales of the day (sample)|6530.00
+2025-11-24|Appointments of the day (sample)|19710.00
+2025-11-24|Shop sales of the day (sample)|5740.00
+2025-11-25|Appointments of the day (sample)|20860.00
+2025-11-25|Shop sales of the day (sample)|5230.00
+2025-11-26|Appointments of the day (sample)|17610.00
+2025-11-26|Shop sales of the day (sample)|5970.00
+2025-11-27|Appointments of the day (sample)|19330.00
+2025-11-27|Shop sales of the day (sample)|6140.00
+2025-11-28|Appointments of the day (sample)|19520.00
+2025-11-28|Shop sales of the day (sample)|5280.00
+2025-11-29|Appointments of the day (sample)|23690.00
+2025-11-29|Shop sales of the day (sample)|6240.00
+2025-12-01|Appointments of the day (sample)|22580.00
+2025-12-01|Shop sales of the day (sample)|7360.00
+2025-12-02|Appointments of the day (sample)|23230.00
+2025-12-02|Shop sales of the day (sample)|5870.00
+2025-12-03|Appointments of the day (sample)|22800.00
+2025-12-03|Shop sales of the day (sample)|6520.00
+2025-12-04|Appointments of the day (sample)|23660.00
+2025-12-04|Shop sales of the day (sample)|5480.00
+2025-12-05|Appointments of the day (sample)|21940.00
+2025-12-05|Shop sales of the day (sample)|5480.00
+2025-12-06|Appointments of the day (sample)|26880.00
+2025-12-06|Shop sales of the day (sample)|7740.00
+2025-12-08|Appointments of the day (sample)|19570.00
+2025-12-08|Shop sales of the day (sample)|7420.00
+2025-12-09|Appointments of the day (sample)|21940.00
+2025-12-09|Shop sales of the day (sample)|6840.00
+2025-12-10|Appointments of the day (sample)|22580.00
+2025-12-10|Shop sales of the day (sample)|5740.00
+2025-12-11|Appointments of the day (sample)|20000.00
+2025-12-11|Shop sales of the day (sample)|7290.00
+2025-12-12|Appointments of the day (sample)|23010.00
+2025-12-12|Shop sales of the day (sample)|5550.00
+2025-12-13|Appointments of the day (sample)|26880.00
+2025-12-13|Shop sales of the day (sample)|8710.00
+2025-12-15|Appointments of the day (sample)|19360.00
+2025-12-15|Shop sales of the day (sample)|5810.00
+2025-12-16|Appointments of the day (sample)|21510.00
+2025-12-16|Shop sales of the day (sample)|5810.00
+2025-12-17|Appointments of the day (sample)|22370.00
+2025-12-17|Shop sales of the day (sample)|6650.00
+2025-12-18|Appointments of the day (sample)|23230.00
+2025-12-18|Shop sales of the day (sample)|6450.00
+2025-12-19|Appointments of the day (sample)|20430.00
+2025-12-19|Shop sales of the day (sample)|6190.00
+2025-12-20|Appointments of the day (sample)|28760.00
+2025-12-20|Shop sales of the day (sample)|8470.00
+2025-12-22|Appointments of the day (sample)|21720.00
+2025-12-22|Shop sales of the day (sample)|6520.00
+2025-12-23|Appointments of the day (sample)|20650.00
+2025-12-23|Shop sales of the day (sample)|6900.00
+2025-12-24|Appointments of the day (sample)|19790.00
+2025-12-24|Shop sales of the day (sample)|5810.00
+2025-12-25|Appointments of the day (sample)|19570.00
+2025-12-25|Shop sales of the day (sample)|6450.00
+2025-12-26|Appointments of the day (sample)|21080.00
+2025-12-26|Shop sales of the day (sample)|7100.00
+2025-12-27|Appointments of the day (sample)|24190.00
+2025-12-27|Shop sales of the day (sample)|8470.00
+2025-12-29|Appointments of the day (sample)|23660.00
+2025-12-29|Shop sales of the day (sample)|5480.00
+2025-12-30|Appointments of the day (sample)|23230.00
+2025-12-30|Shop sales of the day (sample)|5680.00
+2025-12-31|Appointments of the day (sample)|20650.00
+2025-12-31|Shop sales of the day (sample)|5740.00
+2026-01-01|Appointments of the day (sample)|19820.00
+2026-01-01|Shop sales of the day (sample)|5600.00
+2026-01-02|Appointments of the day (sample)|17530.00
+2026-01-02|Shop sales of the day (sample)|5150.00
+2026-01-03|Appointments of the day (sample)|24540.00
+2026-01-03|Shop sales of the day (sample)|6080.00
+2026-01-05|Appointments of the day (sample)|20200.00
+2026-01-05|Shop sales of the day (sample)|5430.00
+2026-01-06|Appointments of the day (sample)|20970.00
+2026-01-06|Shop sales of the day (sample)|5090.00
+2026-01-07|Appointments of the day (sample)|17150.00
+2026-01-07|Shop sales of the day (sample)|4970.00
+2026-01-08|Appointments of the day (sample)|19820.00
+2026-01-08|Shop sales of the day (sample)|5030.00
+2026-01-09|Appointments of the day (sample)|20770.00
+2026-01-09|Shop sales of the day (sample)|5090.00
+2026-01-10|Appointments of the day (sample)|22390.00
+2026-01-10|Shop sales of the day (sample)|7860.00
+2026-01-12|Appointments of the day (sample)|18680.00
+2026-01-12|Shop sales of the day (sample)|6230.00
+2026-01-13|Appointments of the day (sample)|19820.00
+2026-01-13|Shop sales of the day (sample)|4860.00
+2026-01-14|Appointments of the day (sample)|17150.00
+2026-01-14|Shop sales of the day (sample)|5490.00
+2026-01-15|Appointments of the day (sample)|17920.00
+2026-01-15|Shop sales of the day (sample)|5030.00
+2026-01-16|Appointments of the day (sample)|20580.00
+2026-01-16|Shop sales of the day (sample)|5200.00
+2026-01-17|Appointments of the day (sample)|24540.00
+2026-01-17|Shop sales of the day (sample)|7720.00
+2026-01-19|Appointments of the day (sample)|20010.00
+2026-01-19|Shop sales of the day (sample)|5150.00
+2026-01-20|Appointments of the day (sample)|17530.00
+2026-01-20|Shop sales of the day (sample)|6000.00
+2026-01-21|Appointments of the day (sample)|17730.00
+2026-01-21|Shop sales of the day (sample)|5260.00
+2026-01-22|Appointments of the day (sample)|18870.00
+2026-01-22|Shop sales of the day (sample)|5490.00
+2026-01-23|Appointments of the day (sample)|19820.00
+2026-01-23|Shop sales of the day (sample)|6120.00
+2026-01-24|Appointments of the day (sample)|22870.00
+2026-01-24|Shop sales of the day (sample)|7930.00
+2026-01-26|Appointments of the day (sample)|17340.00
+2026-01-26|Shop sales of the day (sample)|5430.00
+2026-01-27|Appointments of the day (sample)|18490.00
+2026-01-27|Shop sales of the day (sample)|6120.00
+2026-01-28|Appointments of the day (sample)|18490.00
+2026-01-28|Shop sales of the day (sample)|5770.00
+2026-01-29|Appointments of the day (sample)|17150.00
+2026-01-29|Shop sales of the day (sample)|6400.00
+2026-01-30|Appointments of the day (sample)|19630.00
+2026-01-30|Shop sales of the day (sample)|5320.00
+2026-01-31|Appointments of the day (sample)|25730.00
+2026-01-31|Shop sales of the day (sample)|6790.00
+2026-02-02|Appointments of the day (sample)|15970.00
+2026-02-02|Shop sales of the day (sample)|4470.00
+2026-02-03|Appointments of the day (sample)|16120.00
+2026-02-03|Shop sales of the day (sample)|5250.00
+2026-02-04|Appointments of the day (sample)|15360.00
+2026-02-04|Shop sales of the day (sample)|4100.00
+2026-02-05|Appointments of the day (sample)|15660.00
+2026-02-05|Shop sales of the day (sample)|4840.00
+2026-02-06|Appointments of the day (sample)|14590.00
+2026-02-06|Shop sales of the day (sample)|4470.00
+2026-02-07|Appointments of the day (sample)|20540.00
+2026-02-07|Shop sales of the day (sample)|6560.00
+2026-02-09|Appointments of the day (sample)|13820.00
+2026-02-09|Shop sales of the day (sample)|5250.00
+2026-02-10|Appointments of the day (sample)|15970.00
+2026-02-10|Shop sales of the day (sample)|4880.00
+2026-02-11|Appointments of the day (sample)|16430.00
+2026-02-11|Shop sales of the day (sample)|4100.00
+2026-02-12|Appointments of the day (sample)|15970.00
+2026-02-12|Shop sales of the day (sample)|4560.00
+2026-02-13|Appointments of the day (sample)|16280.00
+2026-02-13|Shop sales of the day (sample)|5250.00
+2026-02-14|Appointments of the day (sample)|19960.00
+2026-02-14|Shop sales of the day (sample)|6620.00
+2026-02-16|Appointments of the day (sample)|15360.00
+2026-02-16|Shop sales of the day (sample)|4980.00
+2026-02-17|Appointments of the day (sample)|14900.00
+2026-02-17|Shop sales of the day (sample)|4190.00
+2026-02-18|Appointments of the day (sample)|16280.00
+2026-02-18|Shop sales of the day (sample)|4010.00
+2026-02-19|Appointments of the day (sample)|15360.00
+2026-02-19|Shop sales of the day (sample)|4330.00
+2026-02-20|Appointments of the day (sample)|16280.00
+2026-02-20|Shop sales of the day (sample)|4700.00
+2026-02-21|Appointments of the day (sample)|19200.00
+2026-02-21|Shop sales of the day (sample)|6330.00
+2026-02-23|Appointments of the day (sample)|15970.00
+2026-02-23|Shop sales of the day (sample)|4470.00
+2026-02-24|Appointments of the day (sample)|14280.00
+2026-02-24|Shop sales of the day (sample)|4750.00
+2026-02-25|Appointments of the day (sample)|16120.00
+2026-02-25|Shop sales of the day (sample)|4190.00
+2026-02-26|Appointments of the day (sample)|16280.00
+2026-02-26|Shop sales of the day (sample)|5250.00
+2026-02-27|Appointments of the day (sample)|15510.00
+2026-02-27|Shop sales of the day (sample)|4980.00
+2026-02-28|Appointments of the day (sample)|18620.00
+2026-02-28|Shop sales of the day (sample)|5870.00
+2026-03-02|Appointments of the day (sample)|16910.00
+2026-03-02|Shop sales of the day (sample)|6000.00
+2026-03-03|Appointments of the day (sample)|16730.00
+2026-03-03|Shop sales of the day (sample)|4910.00
+2026-03-04|Appointments of the day (sample)|19640.00
+2026-03-04|Shop sales of the day (sample)|5070.00
+2026-03-05|Appointments of the day (sample)|19100.00
+2026-03-05|Shop sales of the day (sample)|5840.00
+2026-03-06|Appointments of the day (sample)|19100.00
+2026-03-06|Shop sales of the day (sample)|5400.00
+2026-03-07|Appointments of the day (sample)|24100.00
+2026-03-07|Shop sales of the day (sample)|7430.00
+2026-03-09|Appointments of the day (sample)|17820.00
+2026-03-09|Shop sales of the day (sample)|6110.00
+2026-03-10|Appointments of the day (sample)|16910.00
+2026-03-10|Shop sales of the day (sample)|6170.00
+2026-03-11|Appointments of the day (sample)|18190.00
+2026-03-11|Shop sales of the day (sample)|4860.00
+2026-03-12|Appointments of the day (sample)|18010.00
+2026-03-12|Shop sales of the day (sample)|5400.00
+2026-03-13|Appointments of the day (sample)|19640.00
+2026-03-13|Shop sales of the day (sample)|4640.00
+2026-03-14|Appointments of the day (sample)|22510.00
+2026-03-14|Shop sales of the day (sample)|7840.00
+2026-03-16|Appointments of the day (sample)|16730.00
+2026-03-16|Shop sales of the day (sample)|5840.00
+2026-03-17|Appointments of the day (sample)|18550.00
+2026-03-17|Shop sales of the day (sample)|4910.00
+2026-03-18|Appointments of the day (sample)|19100.00
+2026-03-18|Shop sales of the day (sample)|5400.00
+2026-03-19|Appointments of the day (sample)|19100.00
+2026-03-19|Shop sales of the day (sample)|5290.00
+2026-03-20|Appointments of the day (sample)|19280.00
+2026-03-20|Shop sales of the day (sample)|6110.00
+2026-03-21|Appointments of the day (sample)|23190.00
+2026-03-21|Shop sales of the day (sample)|6340.00
+2026-03-23|Appointments of the day (sample)|17640.00
+2026-03-23|Shop sales of the day (sample)|4800.00
+2026-03-24|Appointments of the day (sample)|19820.00
+2026-03-24|Shop sales of the day (sample)|5130.00
+2026-03-25|Appointments of the day (sample)|19100.00
+2026-03-25|Shop sales of the day (sample)|4800.00
+2026-03-26|Appointments of the day (sample)|19820.00
+2026-03-26|Shop sales of the day (sample)|6170.00
+2026-03-27|Appointments of the day (sample)|17640.00
+2026-03-27|Shop sales of the day (sample)|6000.00
+2026-03-28|Appointments of the day (sample)|22050.00
+2026-03-28|Shop sales of the day (sample)|6410.00
+2026-03-30|Appointments of the day (sample)|18730.00
+2026-03-30|Shop sales of the day (sample)|4690.00
+2026-03-31|Appointments of the day (sample)|16370.00
+2026-03-31|Shop sales of the day (sample)|5670.00
+2026-04-01|Appointments of the day (sample)|19710.00
+2026-04-01|Shop sales of the day (sample)|6370.00
+2026-04-02|Appointments of the day (sample)|20140.00
+2026-04-02|Shop sales of the day (sample)|6240.00
+2026-04-03|Appointments of the day (sample)|19920.00
+2026-04-03|Shop sales of the day (sample)|5650.00
+2026-04-04|Appointments of the day (sample)|24900.00
+2026-04-04|Shop sales of the day (sample)|8530.00
+2026-04-06|Appointments of the day (sample)|21870.00
+2026-04-06|Shop sales of the day (sample)|7410.00
+2026-04-07|Appointments of the day (sample)|20790.00
+2026-04-07|Shop sales of the day (sample)|7020.00
+2026-04-08|Appointments of the day (sample)|21010.00
+2026-04-08|Shop sales of the day (sample)|7470.00
+2026-04-09|Appointments of the day (sample)|21660.00
+2026-04-09|Shop sales of the day (sample)|6110.00
+2026-04-10|Appointments of the day (sample)|23610.00
+2026-04-10|Shop sales of the day (sample)|6560.00
+2026-04-11|Appointments of the day (sample)|26530.00
+2026-04-11|Shop sales of the day (sample)|7390.00
+2026-04-13|Appointments of the day (sample)|20140.00
+2026-04-13|Shop sales of the day (sample)|6950.00
+2026-04-14|Appointments of the day (sample)|22740.00
+2026-04-14|Shop sales of the day (sample)|5650.00
+2026-04-15|Appointments of the day (sample)|21660.00
+2026-04-15|Shop sales of the day (sample)|6760.00
+2026-04-16|Appointments of the day (sample)|20790.00
+2026-04-16|Shop sales of the day (sample)|6240.00
+2026-04-17|Appointments of the day (sample)|20790.00
+2026-04-17|Shop sales of the day (sample)|6560.00
+2026-04-18|Appointments of the day (sample)|28150.00
+2026-04-18|Shop sales of the day (sample)|7960.00
+2026-04-20|Appointments of the day (sample)|19710.00
+2026-04-20|Shop sales of the day (sample)|6500.00
+2026-04-21|Appointments of the day (sample)|22520.00
+2026-04-21|Shop sales of the day (sample)|6370.00
+2026-04-22|Appointments of the day (sample)|21220.00
+2026-04-22|Shop sales of the day (sample)|7280.00
+2026-04-23|Appointments of the day (sample)|20570.00
+2026-04-23|Shop sales of the day (sample)|5520.00
+2026-04-24|Appointments of the day (sample)|23170.00
+2026-04-24|Shop sales of the day (sample)|6820.00
+2026-04-25|Appointments of the day (sample)|25180.00
+2026-04-25|Shop sales of the day (sample)|7230.00
+2026-04-27|Appointments of the day (sample)|22310.00
+2026-04-27|Shop sales of the day (sample)|5780.00
+2026-04-28|Appointments of the day (sample)|19490.00
+2026-04-28|Shop sales of the day (sample)|7150.00
+2026-04-29|Appointments of the day (sample)|23390.00
+2026-04-29|Shop sales of the day (sample)|5520.00
+2026-04-30|Appointments of the day (sample)|22740.00
+2026-04-30|Shop sales of the day (sample)|6500.00
+2026-05-01|Appointments of the day (sample)|21020.00
+2026-05-01|Shop sales of the day (sample)|6950.00
+2026-05-02|Appointments of the day (sample)|26010.00
+2026-05-02|Shop sales of the day (sample)|8530.00
+2026-05-04|Appointments of the day (sample)|19520.00
+2026-05-04|Shop sales of the day (sample)|7210.00
+2026-05-05|Appointments of the day (sample)|21450.00
+2026-05-05|Shop sales of the day (sample)|7010.00
+2026-05-06|Appointments of the day (sample)|22740.00
+2026-05-06|Shop sales of the day (sample)|6180.00
+2026-05-07|Appointments of the day (sample)|19300.00
+2026-05-07|Shop sales of the day (sample)|5920.00
+2026-05-08|Appointments of the day (sample)|22950.00
+2026-05-08|Shop sales of the day (sample)|6760.00
+2026-05-09|Appointments of the day (sample)|28960.00
+2026-05-09|Shop sales of the day (sample)|7560.00
+2026-05-11|Appointments of the day (sample)|19520.00
+2026-05-11|Shop sales of the day (sample)|7210.00
+2026-05-12|Appointments of the day (sample)|19300.00
+2026-05-12|Shop sales of the day (sample)|5980.00
+2026-05-13|Appointments of the day (sample)|20810.00
+2026-05-13|Shop sales of the day (sample)|6180.00
+2026-05-14|Appointments of the day (sample)|21450.00
+2026-05-14|Shop sales of the day (sample)|6500.00
+2026-05-15|Appointments of the day (sample)|21880.00
+2026-05-15|Shop sales of the day (sample)|6310.00
+2026-05-16|Appointments of the day (sample)|26010.00
+2026-05-16|Shop sales of the day (sample)|8290.00
+2026-05-18|Appointments of the day (sample)|21450.00
+2026-05-18|Shop sales of the day (sample)|6440.00
+2026-05-19|Appointments of the day (sample)|20380.00
+2026-05-19|Shop sales of the day (sample)|7080.00
+2026-05-20|Appointments of the day (sample)|20160.00
+2026-05-20|Shop sales of the day (sample)|7080.00
+2026-05-21|Appointments of the day (sample)|22090.00
+2026-05-21|Shop sales of the day (sample)|6950.00
+2026-05-22|Appointments of the day (sample)|20590.00
+2026-05-22|Shop sales of the day (sample)|6950.00
+2026-05-23|Appointments of the day (sample)|25740.00
+2026-05-23|Shop sales of the day (sample)|6840.00
+2026-05-25|Appointments of the day (sample)|22520.00
+2026-05-25|Shop sales of the day (sample)|5920.00
+2026-05-26|Appointments of the day (sample)|19300.00
+2026-05-26|Shop sales of the day (sample)|6050.00
+2026-05-27|Appointments of the day (sample)|19950.00
+2026-05-27|Shop sales of the day (sample)|7270.00
+2026-05-28|Appointments of the day (sample)|22740.00
+2026-05-28|Shop sales of the day (sample)|6370.00
+2026-05-29|Appointments of the day (sample)|19950.00
+2026-05-29|Shop sales of the day (sample)|6440.00
+2026-05-30|Appointments of the day (sample)|28420.00
+2026-05-30|Shop sales of the day (sample)|7160.00
+2026-06-01|Appointments of the day (sample)|18510.00
+2026-06-01|Shop sales of the day (sample)|5430.00
+2026-06-02|Appointments of the day (sample)|17720.00
+2026-06-02|Shop sales of the day (sample)|5430.00
+2026-06-03|Appointments of the day (sample)|21070.00
+2026-06-03|Shop sales of the day (sample)|5200.00
+2026-06-04|Appointments of the day (sample)|20280.00
+2026-06-04|Shop sales of the day (sample)|5970.00
+2026-06-05|Appointments of the day (sample)|21260.00
+2026-06-05|Shop sales of the day (sample)|5610.00
+2026-06-06|Appointments of the day (sample)|23380.00
+2026-06-06|Shop sales of the day (sample)|6420.00
+2026-06-08|Appointments of the day (sample)|18510.00
+2026-06-08|Shop sales of the day (sample)|5080.00
+2026-06-09|Appointments of the day (sample)|17720.00
+2026-06-09|Shop sales of the day (sample)|5020.00
+2026-06-10|Appointments of the day (sample)|17920.00
+2026-06-10|Shop sales of the day (sample)|6790.00
+2026-06-11|Appointments of the day (sample)|18900.00
+2026-06-11|Shop sales of the day (sample)|6020.00
+2026-06-12|Appointments of the day (sample)|17720.00
+2026-06-12|Shop sales of the day (sample)|5970.00
+2026-06-13|Appointments of the day (sample)|22640.00
+2026-06-13|Shop sales of the day (sample)|7010.00
+2026-06-15|Appointments of the day (sample)|18510.00
+2026-06-15|Shop sales of the day (sample)|5670.00
+2026-06-16|Appointments of the day (sample)|20480.00
+2026-06-16|Shop sales of the day (sample)|6200.00
+2026-06-17|Appointments of the day (sample)|21260.00
+2026-06-17|Shop sales of the day (sample)|5850.00
+2026-06-18|Appointments of the day (sample)|21660.00
+2026-06-18|Shop sales of the day (sample)|6320.00
+2026-06-19|Appointments of the day (sample)|18110.00
+2026-06-19|Shop sales of the day (sample)|5260.00
+2026-06-20|Appointments of the day (sample)|27070.00
+2026-06-20|Shop sales of the day (sample)|7600.00
+2026-06-22|Appointments of the day (sample)|20280.00
+2026-06-22|Shop sales of the day (sample)|5970.00
+2026-06-23|Appointments of the day (sample)|19690.00
+2026-06-23|Shop sales of the day (sample)|6200.00
+2026-06-24|Appointments of the day (sample)|20480.00
+2026-06-24|Shop sales of the day (sample)|5910.00
+2026-06-25|Appointments of the day (sample)|21070.00
+2026-06-25|Shop sales of the day (sample)|6620.00
+2026-06-26|Appointments of the day (sample)|20870.00
+2026-06-26|Shop sales of the day (sample)|5370.00
+2026-06-27|Appointments of the day (sample)|27070.00
+2026-06-27|Shop sales of the day (sample)|8190.00
+2026-06-29|Appointments of the day (sample)|20870.00
+2026-06-29|Shop sales of the day (sample)|5850.00
+2026-06-30|Appointments of the day (sample)|17920.00
+2026-06-30|Shop sales of the day (sample)|5970.00
+2026-07-01|Appointments of the day (sample)|18350.00
+2026-07-01|Shop sales of the day (sample)|5670.00
+2026-07-02|Appointments of the day (sample)|18710.00
+2026-07-02|Shop sales of the day (sample)|4750.00
+2026-07-03|Appointments of the day (sample)|18710.00
+2026-07-03|Shop sales of the day (sample)|4640.00
+2026-07-04|Appointments of the day (sample)|22260.00
+2026-07-04|Shop sales of the day (sample)|6540.00
+2026-07-06|Appointments of the day (sample)|19790.00
+2026-07-06|Shop sales of the day (sample)|5670.00
+2026-07-07|Appointments of the day (sample)|17810.00
+2026-07-07|Shop sales of the day (sample)|5180.00
+2026-07-08|Appointments of the day (sample)|18170.00
+2026-07-08|Shop sales of the day (sample)|6150.00
+2026-07-09|Appointments of the day (sample)|16370.00
+2026-07-09|Shop sales of the day (sample)|4700.00
+2026-07-10|Appointments of the day (sample)|17630.00
+2026-07-10|Shop sales of the day (sample)|5240.00
+2026-07-11|Appointments of the day (sample)|22940.00
+2026-07-11|Shop sales of the day (sample)|6750.00
+2026-07-13|Appointments of the day (sample)|18530.00
+2026-07-13|Shop sales of the day (sample)|6040.00
+2026-07-14|Appointments of the day (sample)|18170.00
+2026-07-14|Shop sales of the day (sample)|5720.00
+2026-07-15|Appointments of the day (sample)|16910.00
+2026-07-15|Shop sales of the day (sample)|5510.00
+2026-07-16|Appointments of the day (sample)|19790.00
+2026-07-16|Shop sales of the day (sample)|5240.00
+2026-07-17|Appointments of the day (sample)|19250.00
+2026-07-17|Shop sales of the day (sample)|6040.00
+2026-07-18|Appointments of the day (sample)|22040.00
+2026-07-18|Shop sales of the day (sample)|6540.00
+2026-07-20|Appointments of the day (sample)|17810.00
+2026-07-20|Shop sales of the day (sample)|4910.00
+2026-07-21|Appointments of the day (sample)|18170.00
+2026-07-21|Shop sales of the day (sample)|5340.00
+2026-07-22|Appointments of the day (sample)|17270.00
+2026-07-22|Shop sales of the day (sample)|5340.00
+2026-07-23|Appointments of the day (sample)|19610.00
+2026-07-23|Shop sales of the day (sample)|5340.00
+2026-07-24|Appointments of the day (sample)|16190.00
+2026-07-24|Shop sales of the day (sample)|4970.00
+2026-07-25|Appointments of the day (sample)|23390.00
+2026-07-25|Shop sales of the day (sample)|7490.00
+2026-07-27|Appointments of the day (sample)|17630.00
+2026-07-27|Shop sales of the day (sample)|5450.00
+2026-07-28|Appointments of the day (sample)|16910.00
+2026-07-28|Shop sales of the day (sample)|5020.00
+2026-07-29|Appointments of the day (sample)|19430.00
+2026-07-29|Shop sales of the day (sample)|5880.00
+2026-07-30|Appointments of the day (sample)|17450.00
+2026-07-30|Shop sales of the day (sample)|4700.00
+2026-07-31|Appointments of the day (sample)|17990.00
+2026-07-31|Shop sales of the day (sample)|4590.00
+2026-08-01|Appointments of the day (sample)|25240.00
+2026-08-01|Shop sales of the day (sample)|6480.00
+2026-08-03|Appointments of the day (sample)|21360.00
+2026-08-03|Shop sales of the day (sample)|6470.00
+2026-08-04|Appointments of the day (sample)|18060.00
+2026-08-04|Shop sales of the day (sample)|5010.00
+2026-08-05|Appointments of the day (sample)|17670.00
+2026-08-05|Shop sales of the day (sample)|5940.00
+2026-08-06|Appointments of the day (sample)|17860.00
+2026-08-06|Shop sales of the day (sample)|5360.00
+2026-08-07|Appointments of the day (sample)|17670.00
+2026-08-07|Shop sales of the day (sample)|6580.00
+2026-08-08|Appointments of the day (sample)|23300.00
+2026-08-08|Shop sales of the day (sample)|7060.00
+2026-08-10|Appointments of the day (sample)|19800.00
+2026-08-10|Shop sales of the day (sample)|6350.00
+2026-08-11|Appointments of the day (sample)|21160.00
+2026-08-11|Shop sales of the day (sample)|5770.00
+2026-08-12|Appointments of the day (sample)|17860.00
+2026-08-12|Shop sales of the day (sample)|5820.00
+2026-08-13|Appointments of the day (sample)|19030.00
+2026-08-13|Shop sales of the day (sample)|5300.00
+2026-08-14|Appointments of the day (sample)|20190.00
+2026-08-14|Shop sales of the day (sample)|5480.00
+2026-08-15|Appointments of the day (sample)|25240.00
+2026-08-15|Shop sales of the day (sample)|6840.00
+2026-08-17|Appointments of the day (sample)|20390.00
+2026-08-17|Shop sales of the day (sample)|5880.00
+2026-08-18|Appointments of the day (sample)|17670.00
+2026-08-18|Shop sales of the day (sample)|5880.00
+2026-08-19|Appointments of the day (sample)|18640.00
+2026-08-19|Shop sales of the day (sample)|6580.00
+2026-08-20|Appointments of the day (sample)|19030.00
+2026-08-20|Shop sales of the day (sample)|5650.00
+2026-08-21|Appointments of the day (sample)|20770.00
+2026-08-21|Shop sales of the day (sample)|5530.00
+2026-08-22|Appointments of the day (sample)|23300.00
+2026-08-22|Shop sales of the day (sample)|7500.00
+2026-08-24|Appointments of the day (sample)|20580.00
+2026-08-24|Shop sales of the day (sample)|5710.00
+2026-08-25|Appointments of the day (sample)|21160.00
+2026-08-25|Shop sales of the day (sample)|6120.00
+2026-08-26|Appointments of the day (sample)|19610.00
+2026-08-26|Shop sales of the day (sample)|6000.00
+2026-08-27|Appointments of the day (sample)|18830.00
+2026-08-27|Shop sales of the day (sample)|6060.00
+2026-08-28|Appointments of the day (sample)|21160.00
+2026-08-28|Shop sales of the day (sample)|6520.00
+2026-08-29|Appointments of the day (sample)|23300.00
+2026-08-29|Shop sales of the day (sample)|8370.00
+2026-08-31|Appointments of the day (sample)|19030.00
+2026-08-31|Shop sales of the day (sample)|6000.00
+2026-09-01|Appointments of the day (sample)|18380.00
+2026-09-01|Shop sales of the day (sample)|5350.00
+2026-09-02|Appointments of the day (sample)|18380.00
+2026-09-02|Shop sales of the day (sample)|5400.00
+2026-09-03|Appointments of the day (sample)|19110.00
+2026-09-03|Shop sales of the day (sample)|4960.00
+2026-09-04|Appointments of the day (sample)|19660.00
+2026-09-04|Shop sales of the day (sample)|5180.00
+2026-09-05|Appointments of the day (sample)|23200.00
+2026-09-05|Shop sales of the day (sample)|6960.00
+2026-09-07|Appointments of the day (sample)|18740.00
+2026-09-07|Shop sales of the day (sample)|6230.00
+2026-09-08|Appointments of the day (sample)|16900.00
+2026-09-08|Shop sales of the day (sample)|5510.00
+2026-09-09|Appointments of the day (sample)|20030.00
+2026-09-09|Shop sales of the day (sample)|5620.00
+2026-09-10|Appointments of the day (sample)|17460.00
+2026-09-10|Shop sales of the day (sample)|5510.00
+2026-09-11|Appointments of the day (sample)|17820.00
+2026-09-11|Shop sales of the day (sample)|5840.00
+2026-09-12|Appointments of the day (sample)|23660.00
+2026-09-12|Shop sales of the day (sample)|7030.00
+2026-09-14|Appointments of the day (sample)|19290.00
+2026-09-14|Shop sales of the day (sample)|5730.00
+2026-09-15|Appointments of the day (sample)|16720.00
+2026-09-15|Shop sales of the day (sample)|6280.00
+2026-09-16|Appointments of the day (sample)|16720.00
+2026-09-16|Shop sales of the day (sample)|5350.00
+2026-09-17|Appointments of the day (sample)|19660.00
+2026-09-17|Shop sales of the day (sample)|5020.00
+2026-09-18|Appointments of the day (sample)|16720.00
+2026-09-18|Shop sales of the day (sample)|4850.00
+2026-09-19|Appointments of the day (sample)|23890.00
+2026-09-19|Shop sales of the day (sample)|6960.00
+2026-09-21|Appointments of the day (sample)|20030.00
+2026-09-21|Shop sales of the day (sample)|6340.00
+2026-09-22|Appointments of the day (sample)|17640.00
+2026-09-22|Shop sales of the day (sample)|6170.00
+2026-09-23|Appointments of the day (sample)|18740.00
+2026-09-23|Shop sales of the day (sample)|5400.00
+2026-09-24|Appointments of the day (sample)|20030.00
+2026-09-24|Shop sales of the day (sample)|4850.00
+2026-09-25|Appointments of the day (sample)|18010.00
+2026-09-25|Shop sales of the day (sample)|4910.00
+2026-09-26|Appointments of the day (sample)|25270.00
+2026-09-26|Shop sales of the day (sample)|7240.00
+2026-09-28|Appointments of the day (sample)|17270.00
+2026-09-28|Shop sales of the day (sample)|4910.00
+2026-09-29|Appointments of the day (sample)|20210.00
+2026-09-29|Shop sales of the day (sample)|5240.00
+2026-09-30|Appointments of the day (sample)|16540.00
+2026-09-30|Shop sales of the day (sample)|5510.00
+2026-10-01|Appointments of the day (sample)|19350.00
+2026-10-01|Shop sales of the day (sample)|5750.00
+2026-10-02|Appointments of the day (sample)|19710.00
+2026-10-02|Shop sales of the day (sample)|5640.00
+2026-10-03|Appointments of the day (sample)|24190.00
+2026-10-03|Shop sales of the day (sample)|6380.00
+2026-10-05|Appointments of the day (sample)|18810.00
+2026-10-05|Shop sales of the day (sample)|4730.00
+2026-10-06|Appointments of the day (sample)|17560.00
+2026-10-06|Shop sales of the day (sample)|5320.00
+2026-10-07|Appointments of the day (sample)|17200.00
+2026-10-07|Shop sales of the day (sample)|5320.00
+2026-10-08|Appointments of the day (sample)|17920.00
+2026-10-08|Shop sales of the day (sample)|4890.00
+2026-10-09|Appointments of the day (sample)|18270.00
+2026-10-09|Shop sales of the day (sample)|5480.00
+2026-10-10|Appointments of the day (sample)|24630.00
+2026-10-10|Shop sales of the day (sample)|6180.00
+2026-10-12|Appointments of the day (sample)|17380.00
+2026-10-12|Shop sales of the day (sample)|6020.00
+2026-10-13|Appointments of the day (sample)|19530.00
+2026-10-13|Shop sales of the day (sample)|5800.00
+2026-10-14|Appointments of the day (sample)|18090.00
+2026-10-14|Shop sales of the day (sample)|4780.00
+2026-10-15|Appointments of the day (sample)|18270.00
+2026-10-15|Shop sales of the day (sample)|5700.00
+2026-10-16|Appointments of the day (sample)|17560.00
+2026-10-16|Shop sales of the day (sample)|5800.00
+2026-10-17|Appointments of the day (sample)|24410.00
+2026-10-17|Shop sales of the day (sample)|6580.00
+2026-10-19|Appointments of the day (sample)|18090.00
+2026-10-19|Shop sales of the day (sample)|4840.00
+2026-10-20|Appointments of the day (sample)|18090.00
+2026-10-20|Shop sales of the day (sample)|4620.00
+2026-10-21|Appointments of the day (sample)|18990.00
+2026-10-21|Shop sales of the day (sample)|5860.00
+2026-10-22|Appointments of the day (sample)|19710.00
+2026-10-22|Shop sales of the day (sample)|5050.00
+2026-10-23|Appointments of the day (sample)|17740.00
+2026-10-23|Shop sales of the day (sample)|5480.00
+2026-10-24|Appointments of the day (sample)|24190.00
+2026-10-24|Shop sales of the day (sample)|6380.00
+2026-10-26|Appointments of the day (sample)|17920.00
+2026-10-26|Shop sales of the day (sample)|5590.00
+2026-10-27|Appointments of the day (sample)|16300.00
+2026-10-27|Shop sales of the day (sample)|5640.00
+2026-10-28|Appointments of the day (sample)|17740.00
+2026-10-28|Shop sales of the day (sample)|5320.00
+2026-10-29|Appointments of the day (sample)|18270.00
+2026-10-29|Shop sales of the day (sample)|5480.00
+2026-10-30|Appointments of the day (sample)|16120.00
+2026-10-30|Shop sales of the day (sample)|4680.00
+2026-10-31|Appointments of the day (sample)|23290.00
+2026-10-31|Shop sales of the day (sample)|6920.00
+2026-11-02|Appointments of the day (sample)|17650.00
+2026-11-02|Shop sales of the day (sample)|5180.00
+2026-11-03|Appointments of the day (sample)|20330.00
+2026-11-03|Shop sales of the day (sample)|4950.00
+2026-11-04|Appointments of the day (sample)|17840.00
+2026-11-04|Shop sales of the day (sample)|6500.00
+2026-11-05|Appointments of the day (sample)|21100.00
+2026-11-05|Shop sales of the day (sample)|5180.00
+2026-11-06|Appointments of the day (sample)|21100.00
+2026-11-06|Shop sales of the day (sample)|6560.00
+2026-11-07|Appointments of the day (sample)|22060.00
+2026-11-07|Shop sales of the day (sample)|8060.00
+2026-11-09|Appointments of the day (sample)|18800.00
+2026-11-09|Shop sales of the day (sample)|5580.00
+2026-11-10|Appointments of the day (sample)|20520.00
+2026-11-10|Shop sales of the day (sample)|5980.00
+2026-11-11|Appointments of the day (sample)|19760.00
+2026-11-11|Shop sales of the day (sample)|6270.00
+2026-11-12|Appointments of the day (sample)|20330.00
+2026-11-12|Shop sales of the day (sample)|4890.00
+2026-11-13|Appointments of the day (sample)|19560.00
+2026-11-13|Shop sales of the day (sample)|5350.00
+2026-11-14|Appointments of the day (sample)|26130.00
+2026-11-14|Shop sales of the day (sample)|6190.00
+2026-11-16|Appointments of the day (sample)|20910.00
+2026-11-16|Shop sales of the day (sample)|5240.00
+2026-11-17|Appointments of the day (sample)|20910.00
+2026-11-17|Shop sales of the day (sample)|5180.00
+2026-11-18|Appointments of the day (sample)|18610.00
+2026-11-18|Shop sales of the day (sample)|5580.00
+2026-11-19|Appointments of the day (sample)|18990.00
+2026-11-19|Shop sales of the day (sample)|5700.00
+2026-11-20|Appointments of the day (sample)|21100.00
+2026-11-20|Shop sales of the day (sample)|6440.00
+2026-11-21|Appointments of the day (sample)|24940.00
+2026-11-21|Shop sales of the day (sample)|7480.00
+2026-11-23|Appointments of the day (sample)|17840.00
+2026-11-23|Shop sales of the day (sample)|5350.00
+2026-11-24|Appointments of the day (sample)|18220.00
+2026-11-24|Shop sales of the day (sample)|5980.00
+2026-11-25|Appointments of the day (sample)|20910.00
+2026-11-25|Shop sales of the day (sample)|5120.00
+2026-11-26|Appointments of the day (sample)|19180.00
+2026-11-26|Shop sales of the day (sample)|6100.00
+2026-11-27|Appointments of the day (sample)|20910.00
+2026-11-27|Shop sales of the day (sample)|6210.00
+2026-11-28|Appointments of the day (sample)|21580.00
+2026-11-28|Shop sales of the day (sample)|6260.00
+2026-11-30|Appointments of the day (sample)|20330.00
+2026-11-30|Shop sales of the day (sample)|6560.00
+2026-12-01|Appointments of the day (sample)|21170.00
+2026-12-01|Shop sales of the day (sample)|7470.00
+2026-12-02|Appointments of the day (sample)|22490.00
+2026-12-02|Shop sales of the day (sample)|6810.00
+2026-12-03|Appointments of the day (sample)|23810.00
+2026-12-03|Shop sales of the day (sample)|6150.00
+2026-12-04|Appointments of the day (sample)|23150.00
+2026-12-04|Shop sales of the day (sample)|5760.00
+2026-01-08|Consultation (sample)|500.00
+2026-01-22|Grooming (Bathing) (sample)|150.00
+2026-02-03|Vaccination (sample)|400.00
+2026-02-17|Surgery (Neuter) (sample)|2500.00
+2026-03-06|Checkup (sample)|350.00
+2026-03-19|Grooming (Nails, Haircut) (sample)|300.00
+2026-03-28|Consultation (sample)|500.00
+2026-04-09|Vaccination (sample)|400.00
+2026-04-23|Surgery (Spay) (sample)|3500.00
+2026-05-07|Checkup (sample)|350.00
+2026-05-21|Grooming (Haircut) (sample)|200.00
+2026-06-04|Consultation (sample)|500.00
+2026-06-18|Vaccination (sample)|400.00
+2026-07-02|Grooming (Nails, Bathing) (sample)|250.00
+2026-07-16|Surgery (Neuter) (sample)|2500.00
+2026-08-12|Checkup (sample)|350.00
+2026-09-09|Consultation (sample)|500.00
+2026-09-24|Grooming (Haircut, Bathing) (sample)|350.00
+2026-10-14|Vaccination (sample)|400.00
+2026-11-11|Surgery (Spay) (sample)|3500.00
+2026-12-04|Receipt #1 - pop (Vaccination) [GCash]|750.00

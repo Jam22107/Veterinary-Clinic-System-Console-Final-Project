@@ -1,0 +1,39 @@
+1|Digital X-Ray Machine|Diagnostic|1|450000.00|2022-06-15|Good|Radiology Room
+2|Lead Apron and Thyroid Shield|Diagnostic|4|6000.00|2022-06-15|Good|Radiology Room
+3|Ultrasound Machine|Diagnostic|1|180000.00|2022-06-15|Good|Exam Room 1
+4|ECG Machine|Diagnostic|1|85000.00|2022-06-18|Good|Exam Room 1
+5|Blood Pressure Monitor|Diagnostic|2|25000.00|2022-06-18|Good|Exam Rooms
+6|Pulse Oximeter|Diagnostic|3|4500.00|2022-06-18|Good|Exam Rooms
+7|Stethoscope|Diagnostic|4|1500.00|2022-06-20|Good|Exam Rooms
+8|Otoscope and Ophthalmoscope Set|Diagnostic|2|18000.00|2022-06-20|Good|Exam Rooms
+9|Digital Thermometer|Diagnostic|6|500.00|2022-06-20|Good|Exam Rooms
+10|Examination Table|Diagnostic|3|8000.00|2022-06-20|Good|Exam Rooms
+11|Pet Weighing Scale|Diagnostic|2|3500.00|2022-06-20|Good|Reception
+12|Microchip Scanner|Diagnostic|2|7000.00|2022-06-22|Good|Reception
+13|Microscope|Laboratory|2|25000.00|2022-07-01|Good|Laboratory
+14|Blood Analyzer|Laboratory|1|120000.00|2022-07-01|Good|Laboratory
+15|Centrifuge|Laboratory|1|30000.00|2022-07-01|Good|Laboratory
+16|Vaccine Refrigerator|Laboratory|2|28000.00|2022-07-01|Good|Laboratory
+17|Surgical Instrument Set|Surgical|4|12000.00|2022-07-10|Good|Surgery Room
+18|Autoclave Sterilizer|Surgical|1|35000.00|2022-07-10|Needs repair|Surgery Room
+19|Anesthesia Machine|Surgical|1|200000.00|2022-08-01|Good|Surgery Room
+20|Surgical Table|Surgical|2|45000.00|2022-08-01|Good|Surgery Room
+21|Surgical Light|Surgical|2|40000.00|2022-08-01|Good|Surgery Room
+22|Patient Monitor|Surgical|1|95000.00|2022-08-01|Good|Surgery Room
+23|Electrocautery Unit|Surgical|1|60000.00|2022-08-05|Good|Surgery Room
+24|Oxygen Concentrator|Surgical|2|35000.00|2022-08-05|Good|Surgery Room
+25|IV Infusion Pump|Surgical|3|30000.00|2022-08-05|Good|Recovery Ward
+26|Dental Scaler|Surgical|1|40000.00|2022-08-10|Needs repair|Surgery Room
+27|Kennel Cage|Ward|12|6000.00|2022-08-15|Good|Recovery Ward
+28|Oxygen Cage|Ward|1|70000.00|2022-08-15|Good|Recovery Ward
+29|Heat Lamp and Warming Pad|Ward|4|3500.00|2022-08-15|Good|Recovery Ward
+30|Pet Carrier|Ward|6|1800.00|2022-08-15|Good|Storage
+31|Muzzle and Restraint Set|Ward|4|2500.00|2022-08-15|Good|Exam Rooms
+32|Grooming Table|Grooming|2|9000.00|2022-09-01|Good|Grooming Area
+33|Pet Dryer|Grooming|2|6000.00|2022-09-01|Good|Grooming Area
+34|Grooming Clipper Set|Grooming|3|5500.00|2022-09-01|Good|Grooming Area
+35|Bathing Tub|Grooming|2|12000.00|2022-09-01|Good|Grooming Area
+36|Computer and Printer|Office|2|35000.00|2022-06-01|Good|Reception
+37|Cash Register and Receipt Printer|Office|1|15000.00|2022-06-01|Good|Reception
+38|Air Conditioner|Office|4|28000.00|2022-06-01|Good|Whole clinic
+39|Portable Ultrasound Scanner|Diagnostic|2|159000.00|2026-12-04|Good|Exam Room 1

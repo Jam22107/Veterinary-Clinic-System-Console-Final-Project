@@ -1,0 +1,38 @@
+Vaccine|Rabies Vaccine|350|10|PetMed Supply|250|Vet Health Distributors|270
+Vaccine|5-in-1 Vaccine|450|10|PetMed Supply|300|Vet Health Distributors|280
+Medicine|Dewormer Tablets|80|20|PetMed Supply|40|Vet Health Distributors|45
+Medicine|Amoxicillin Antibiotic|220|15|VetPharma Inc.|120|MediVet Wholesale|115
+Medicine|Flea and Tick Drops|320|8|VetPharma Inc.|180|MediVet Wholesale|195
+Pet Food|Dog Food 1kg|180|15|Happy Paws Trading|120|PetWorld Wholesale|115
+Pet Food|Cat Food 1kg|190|15|Happy Paws Trading|130|PetWorld Wholesale|140
+Grooming|Pet Shampoo 250ml|160|10|Happy Paws Trading|90|PetWorld Wholesale|85
+Accessories|Dog Collar|140|8|Happy Paws Trading|70|PetWorld Wholesale|75
+Accessories|Cat Litter 5kg|320|10|Happy Paws Trading|200|PetWorld Wholesale|190
+Medicine|Pet Vitamins|200|10|VetPharma Inc.|110|MediVet Wholesale|120
+Vaccine|Kennel Cough Vaccine|500|10|PetMed Supply|350|Vet Health Distributors|330
+Vaccine|Feline 4-in-1 Vaccine|480|10|PetMed Supply|320|Vet Health Distributors|345
+Vaccine|Leptospirosis Vaccine|420|10|PetMed Supply|280|Vet Health Distributors|265
+Medicine|Ivermectin Injection|170|10|VetPharma Inc.|90|MediVet Wholesale|95
+Medicine|Meloxicam Pain Relief|260|10|VetPharma Inc.|150|MediVet Wholesale|140
+Medicine|Eye Drops|130|10|VetPharma Inc.|70|MediVet Wholesale|75
+Medicine|Ear Cleaner|150|10|VetPharma Inc.|85|MediVet Wholesale|80
+Medicine|Probiotic Powder|200|10|VetPharma Inc.|110|MediVet Wholesale|120
+Medicine|Wound Spray|170|8|VetPharma Inc.|95|MediVet Wholesale|90
+Pet Food|Dog Food 5kg|780|10|Happy Paws Trading|550|PetWorld Wholesale|595
+Pet Food|Cat Food 5kg|830|10|Happy Paws Trading|600|PetWorld Wholesale|565
+Pet Food|Puppy Food 1kg|210|12|Happy Paws Trading|140|PetWorld Wholesale|150
+Pet Food|Kitten Food 1kg|220|12|Happy Paws Trading|150|PetWorld Wholesale|140
+Pet Food|Rabbit Pellets 1kg|170|8|Happy Paws Trading|110|PetWorld Wholesale|120
+Pet Food|Hamster Food 500g|100|8|Happy Paws Trading|60|PetWorld Wholesale|55
+Pet Food|Bird Seed Mix 1kg|140|8|Happy Paws Trading|90|PetWorld Wholesale|95
+Grooming|Pet Conditioner 250ml|170|10|PetGlow Supplies|95|Happy Paws Trading|90
+Grooming|Dry Shampoo 200ml|180|8|PetGlow Supplies|100|Happy Paws Trading|110
+Grooming|Ear Wipes (pack)|110|10|PetGlow Supplies|60|Happy Paws Trading|55
+Grooming|Pet Nail Clipper|130|8|PetGlow Supplies|70|Happy Paws Trading|75
+Grooming|Flea Comb|80|8|PetGlow Supplies|40|Happy Paws Trading|40
+Accessories|Dog Leash|170|8|Happy Paws Trading|90|PetWorld Wholesale|95
+Accessories|Cat Collar with Bell|100|8|Happy Paws Trading|50|PetWorld Wholesale|45
+Accessories|Pet Food Bowl|120|10|Happy Paws Trading|60|PetWorld Wholesale|65
+Accessories|Cat Scratching Post|420|5|Happy Paws Trading|250|PetWorld Wholesale|235
+Accessories|Dog Chew Toy|90|10|Happy Paws Trading|45|PetWorld Wholesale|50
+Accessories|Pet Bed (medium)|600|5|Happy Paws Trading|350|PetWorld Wholesale|330

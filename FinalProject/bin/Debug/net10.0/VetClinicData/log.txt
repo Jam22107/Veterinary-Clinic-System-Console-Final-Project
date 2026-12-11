@@ -1,0 +1,16 @@
+2026-12-04 00:27:05|Customer rit|Entered the customer menu
+2026-12-04 00:28:28|Customer rit|Booked appointment #1: Vaccination for pop (rit) with Dr. Reyes
+2026-12-04 00:28:36|Dr. Reyes|Logged in
+2026-12-04 00:29:34|Dr. Reyes|Finished the treatment of pop (appointment #1), bill PHP 750.00
+2026-12-04 00:29:54|Customer rit|Entered the customer menu
+2026-12-04 00:30:32|Maria Santos (Receptionist)|Logged in
+2026-12-04 00:31:06|Maria Santos (Receptionist)|Logged in
+2026-12-04 00:31:10|Maria Santos (Receptionist)|Payment of PHP 750.00 received (GCash) for appointment #1
+2026-12-04 00:34:06|Admin|Logged in
+2026-12-04 01:11:35|Admin|Logged in
+2026-12-04 01:12:18|Admin|Logged in
+2026-12-04 01:18:55|Admin|Logged in
+2026-12-04 01:20:47|Admin|Bought equipment 2 x Portable Ultrasound Scanner for PHP 318,000.00 from MedEquip Philippines
+2026-12-04 13:35:16|Admin|Logged in
+2026-12-04 13:37:15|Admin|Logged in
+2026-12-11 13:51:44|Dr. Reyes|Logged in

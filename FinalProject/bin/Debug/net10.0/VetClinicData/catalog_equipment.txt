@@ -1,0 +1,38 @@
+Diagnostic|Portable X-Ray Unit|Radiology Room|MedEquip Philippines|320000|BioMed Trading|339200
+Diagnostic|Digital Dental X-Ray Sensor|Surgery Room|MedEquip Philippines|95000|BioMed Trading|89300
+Diagnostic|Portable Ultrasound Scanner|Exam Room 1|BioMed Trading|150000|MedEquip Philippines|159000
+Diagnostic|Blood Glucose Meter|Exam Rooms|BioMed Trading|3500|MedEquip Philippines|3290
+Diagnostic|Digital Stethoscope|Exam Rooms|VetTech Supplies|9500|MedEquip Philippines|10070
+Diagnostic|Digital Thermometer|Exam Rooms|VetTech Supplies|500|MedEquip Philippines|470
+Diagnostic|Pet Weighing Scale|Reception|VetTech Supplies|3500|MedEquip Philippines|3710
+Diagnostic|Wood's Lamp|Exam Room 1|BioMed Trading|6000|MedEquip Philippines|5640
+Surgical|Surgical Instrument Set|Surgery Room|SurgiCare Supply|12000|MedEquip Philippines|12720
+Surgical|Surgical Light|Surgery Room|SurgiCare Supply|40000|MedEquip Philippines|37600
+Surgical|Surgical Table|Surgery Room|SurgiCare Supply|45000|MedEquip Philippines|47700
+Surgical|Anesthesia Machine|Surgery Room|MedEquip Philippines|200000|SurgiCare Supply|188000
+Surgical|Patient Monitor|Surgery Room|MedEquip Philippines|95000|SurgiCare Supply|100700
+Surgical|Suction Machine|Surgery Room|SurgiCare Supply|28000|MedEquip Philippines|26320
+Surgical|Dental Scaler|Surgery Room|MedEquip Philippines|40000|SurgiCare Supply|42400
+Surgical|Autoclave Sterilizer|Surgery Room|SurgiCare Supply|35000|MedEquip Philippines|32900
+Laboratory|Microscope|Laboratory|BioMed Trading|25000|LabWorld Philippines|26500
+Laboratory|Blood Analyzer|Laboratory|BioMed Trading|120000|LabWorld Philippines|112800
+Laboratory|Centrifuge|Laboratory|BioMed Trading|30000|LabWorld Philippines|31800
+Laboratory|Urine Analyzer|Laboratory|BioMed Trading|45000|LabWorld Philippines|42300
+Laboratory|Vaccine Refrigerator|Laboratory|MedEquip Philippines|28000|BioMed Trading|29680
+Laboratory|Incubator|Laboratory|BioMed Trading|55000|LabWorld Philippines|51700
+Ward|Kennel Cage|Recovery Ward|PetCare Equipment Co.|6000|VetTech Supplies|6360
+Ward|Oxygen Cage|Recovery Ward|PetCare Equipment Co.|70000|VetTech Supplies|65800
+Ward|Heat Lamp and Warming Pad|Recovery Ward|PetCare Equipment Co.|3500|VetTech Supplies|3710
+Ward|Pet Carrier|Storage|PetCare Equipment Co.|1800|VetTech Supplies|1690
+Ward|IV Infusion Pump|Recovery Ward|MedEquip Philippines|30000|PetCare Equipment Co.|31800
+Ward|Pet Stretcher|Storage|PetCare Equipment Co.|7500|VetTech Supplies|7050
+Grooming|Grooming Table|Grooming Area|GroomPro Supply|9000|PetGlow Supplies|9540
+Grooming|Pet Dryer|Grooming Area|GroomPro Supply|6000|PetGlow Supplies|5640
+Grooming|Grooming Clipper Set|Grooming Area|GroomPro Supply|5500|PetGlow Supplies|5830
+Grooming|Bathing Tub|Grooming Area|GroomPro Supply|12000|PetGlow Supplies|11280
+Grooming|Nail Grinder|Grooming Area|GroomPro Supply|2500|PetGlow Supplies|2650
+Office|Computer and Printer|Reception|OfficeHub Trading|35000|CompuWorld Trading|32900
+Office|Cash Register and Receipt Printer|Reception|OfficeHub Trading|15000|CompuWorld Trading|15900
+Office|Air Conditioner|Whole clinic|OfficeHub Trading|28000|CompuWorld Trading|26320
+Office|Filing Cabinet|Reception|OfficeHub Trading|6500|CompuWorld Trading|6890
+Office|Waiting Area Chairs (set)|Reception|OfficeHub Trading|9000|CompuWorld Trading|8460

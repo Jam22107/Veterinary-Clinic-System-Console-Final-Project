@@ -1,0 +1,19 @@
+============================================
+          VETERINARY CLINIC - RECEIPT
+============================================
+Receipt No   : 1
+Date         : 2026-12-07 09:30 AM
+Owner        : rit
+Pet          : pop (Dog)
+Veterinarian : Dr. Reyes (License: PRC-0012345)
+--------------------------------------------
+Vaccination fee                   PHP 400.00
+Products used: Rabies Vaccine x1
+Products                          PHP 350.00
+--------------------------------------------
+TOTAL                             PHP 750.00
+Paid (GCash)                      PHP 750.00
+Change                              PHP 0.00
+                *** PAID ***
+============================================
+        Thank you for trusting us!
